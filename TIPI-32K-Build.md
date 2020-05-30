@@ -13,6 +13,8 @@ To build a TIPI-32K board, you'll need:
 
 The design files are in github under the hardware folder for this specific project. They are in KiCad format. You can install KiCad if you want to modify gerbers (for a new vendor or to customized the design), or review the schematic and PCB layout as well as the parts mapping for the BOM. 
 
-If you do want to build your own, I strongly recommend you order the boards with SMT parts already placed.  All properly formatted BOM, Placement and Gerber files are located in the [SMT](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech/gerbers/SMT%20files) directory on Github.  These can be used to do a very fast and economical PCB fab and SMT build at JLCPCB, or be modifed for builds at other proto PCB houses.    
+If you do want to build your own, I strongly recommend you order the boards with SMT parts already placed.  All properly formatted BOM, Placement and Gerber files are located in the [SMT](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech/gerbers/SMT%20files) directory on Github.  These can be used to do a very fast and economical PCB fab and SMT build at JLCPCB, or be modifed for builds at other proto PCB houses.  
+
+![Built](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTA2XzE2MTU1OC5qcGcqN2VkNmE4MjgzNzA2YzdlMTg4ZDU3OTM2OWI5OWVlYTA)  
 
 I source most parts from JLCPCB, DigiKey, and ebay.   You can find a complete [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls) with links to the vendors in the TIPI/32k hardware repository.
