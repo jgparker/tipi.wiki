@@ -1,12 +1,15 @@
-TIPI-32K Installation
-TIPI-32K prerequisites:
+## TIPI-32K Installation
 
-    TIPI-32K 
-    Powersupply for TIPI and/or Raspberry Pi (Both Optional).    Suitable separate powersuppply for your Raspberry PI.
-    Your own Raspberry PI Zero W
-    SD-card with Jedimatt42's SD-Card image flashed ( instructions on his Wiki )
+### TIPI-32K prerequisites:
+
+* TIPI-32K board
+* Your own Raspberry PI Zero W (with TIPI/32K specific header and optional power header added)
+* SD-card with Jedimatt42's SD-Card image flashed ( instructions on his Wiki )
+* Suitable power supply for TIPI and/or Raspberry Pi (Both Optional, Pi uUSB supplies work well).    
+* A good used Speech Synthesizer housing or 3D printed housing (Optional)
 
 A board to board header is included for the Pi to connect the PI to the TIPI board.
+
 Determine CRUBASE
 
 The TIPI-32K ships (if built by J-DAT) with the CRUBASE set to >1000 ( no cru jumper set )
