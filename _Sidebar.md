@@ -1,14 +1,14 @@
-## TIPI/32K Home
+### [TIPI/32K Home](https://github.com/jgparker/tipi/wiki)
 
 ### Usage:
 
-* Why-TIPI-32K
 * [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
 * TIPI-to-PI-Connection
 * Which-PI 
 * Raspberry-PI-configuration
 * FAQ
 * Downloads
+* Why-TIPI-32K
 
 ### Details:
 
