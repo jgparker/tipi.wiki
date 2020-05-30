@@ -20,6 +20,7 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 Getting Started:
 
 [TIPI/32K Installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
+
 [Design Files - Jump in! Or just browse to understand.](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech)
 
 [Atariage Development/ Support Thread](https://atariage.com/forums/topic/304361-tipi-in-a-speech-synthesizer-housing/)
