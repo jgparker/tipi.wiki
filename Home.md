@@ -15,6 +15,8 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 * Reduce cost by integrating the TIPI and 32K cards, using the Pi ZeroW, and designing for low cost production.
 * Have some fun with the TIPI, and getting more TIPIs in the hands of us casual TI-99/4A users. 
 
+![TIPI/32K](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI3XzE0MDEwNy5qcGcqMTFiNDZiMzIzZmQ3NDU4YTU2MzYwNTA5MmQ2ZWQzYTM)
+
 Getting Started:
 
 [TIPI/32K Installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
