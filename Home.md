@@ -7,7 +7,7 @@ For all things common to the normal TIPI, please see [Jedimatt42's TIPI wiki](ht
 
 What is TIPI/32K?
 
-![TIPI-32K](https://atariage.com/forums/uploads/monthly_2020_04/image.thumb.png.b5e0722455259a682a73cf1ef65c9011.png)
+![TIPI-32K]http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjB2cy10aXBpLnBuZyo4YTY0NjEwMzQzNGJjNGJkNWVkNGVkMDJkYjA5MWFiNQ)
 
 TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and ElectricLab, but modified to fit in the TI-99/4A speech synthesizer housing.  It combines both the sideport TIPI and the sideport 32K memory expansion into a single PCB.  The primary goals of this version are to:
 
