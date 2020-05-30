@@ -1,7 +1,7 @@
 # Welcome to the TIPI/32K wiki!
 
 This Wiki cover items specific to the TIPI/32K designed to fit in the Speech Synthesizer housing.
-For all things related to the normal TIPI, see Jedimatt42's wiki.  This is a work in progress, but I will update and refine as quickly as I can.  
+For all things common to the normal TIPI, please see [Jedimatt42's TIPI wiki](https://github.com/jedimatt42/tipi/wiki).  This Wiki is still very much a work in progress, but I will update and refine as quickly as I can.  
 
 [https://github.com/jedimatt42/tipi/wiki](https://github.com/jedimatt42/tipi/wiki)
 
