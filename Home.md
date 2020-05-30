@@ -5,8 +5,6 @@ For all things related to the normal TIPI, see Jedimatt42's wiki
 
 [https://github.com/jedimatt42/tipi/wiki](https://github.com/jedimatt42/tipi/wiki)
 
-* By defalut, the TIPI/32K comes with the jumper (r7) to power the Tipi off the console power.
-
 What is TIPI/32?
 
 TIPI/32k is a Version of the original TIPI designed by Jedimatt42 and Electriclab, but modified to fit in the TI-99/4 speech synthesizer housing.  It combines both the sideport TIPI and the sideport 32K memory expansion.  The primary Goals of this version are to
@@ -15,10 +13,10 @@ TIPI/32k is a Version of the original TIPI designed by Jedimatt42 and Electricla
 * Reduce cost of the TIPI by integrating the TIPI and 32K cards, and by designing for low cost production
 * 
 
-Configurations:
-J-Data's combined TIPI/32K - specific info: https://github.com/jgparker/tipi/wiki
-sideport model is available requiring a Jedimatt42 style 32k adapter, or something with equivalent header connector such as the sideport SAMS memory adapter.
-Peripheral Expansion Box board is available, called TipiPEB.
+Known TIPI Configurations:
+* Sideport model is available requiring a Jedimatt42 style 32k adapter.
+* Peripheral Expansion Box board is available, called TipiPEB.
+* J-Data's combined TIPI/32K - specific info: https://github.com/jgparker/tipi/wiki
 
 Getting Started (Start Here!!!)
 
@@ -32,13 +30,26 @@ Atariage Support Thread
 
 Atariage Development Thread
 
-Where to buy
+## Where to buy
 
 Buy assembled at ArcadeShopper
 
 You must still provide your own Raspberry PI Zero W, micro-sd card, 
 and 2.5amp or greater power supply to the Raspberry PI.
 
-To build it yourself
+## To build it yourself
 
-Requires a method to program the Xilinx CPLD (Xilinx CPLD programming cable or your Raspberry pie  and 5 jumper wires) , eprom programmer, a place to fab pc boards, and sourcing parts. The design files are in github under the hardware folder for this specific project. They are in KiCad format. You can install KiCad, if you want ot modify gerbers (for a new vendor), and review the schematic and pc board layout as well as the parts mapping for the BOM. I source most parts from JCLPCB, DigiKey, and ebay.  A complete BOM with links to the vendors is on the 
+To build a TIPI32K board yourself you'll need:
+ 
+* A method to program the Xilinx CPLD (your Raspberry pie and 5 jumper wires or Xilinx CPLD programming cable)
+* EPROM programmer
+* A place to fab pc boards
+* A source parts. 
+* A good Soldering Iron (How good depends if if you solder the SMT parts yourself or not)
+
+The design files are in github under the hardware folder for this specific project. They are in KiCad format. You can install KiCad, if you want ot modify gerbers (for a new vendor), and review the schematic and pc board layout as well as the parts mapping for the BOM. 
+
+I strongly recommend you order the boards with SMT parts placed.  All properly formatted BOM, Placement and gerber files are located in the SMT directory on Github.  
+
+I source most parts from JCLPCB, DigiKey, and ebay.  
+A complete BOM with links to the vendors is in the TIPI/32k HW repository 
