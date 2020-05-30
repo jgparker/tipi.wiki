@@ -1,13 +1,13 @@
-## Home
+Home
 
-### Usage:
+Usage:
 
-*     Why-TIPI
-*     tipi-installation
-*     tipipeb-installation
-*     TIPI-to-PI-Wiring
-*     Which-PI
-*     TIFILES
+Why-TIPI
+tipi-installation
+tipipeb-installation
+TIPI-to-PI-Wiring
+Which-PI
+TIFILES
 *     Raspberry-PI-configuration
 *     FAQ
 *     TIPICFG
