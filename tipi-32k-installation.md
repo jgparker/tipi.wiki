@@ -26,17 +26,17 @@ Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using E
 
 ### Connect to the PI
 
-Carefully follow the details on the Raspberry-PI-Hardware page for details and illustrations on how the board to board connector is placed, and who to connect the TIPI/32K and Raspberry PI.
+Carefully follow the details on the [Raspberry-PI-Hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware) page for details and illustrations on how the board to board connector is installed, and how to connect the TIPI/32K and Raspberry PI.
 
-Now plug the Pi ZeroW into the TIPI/32K board. If you are goint to power the PI off the TIPI, connect the jumper from the TIPI/32K to Pin 2 or 4 of the Pi.  I the pi will be powered exteranlly, Jumper sould not be placed and a suitable Micro USB power supply should be used.  I recomend the ones with an in-line power switch to ease power cycling when needed.  
+Now plug the Pi ZeroW into the TIPI/32K board. If you are going to power the PI off the TIPI, connect the jumper from the TIPI/32K power tap to Pin 2 or 4 of the Pi.  If the pi will be powered externally, Jumper should not be placed and a suitable Micro USB power supply should be used.  I recommenced the Raspberry Pi power supplies with an in-line power switch to ease power cycling when needed.  
 
 ### Power up the PI
 
-If used, attach the power cable to the PI. It will boot. PI's don't have power switches. Let the PI finish booting, only takes a minute.
+If used, attach the power cable to the PI. It will boot. PI's don't have power switches. Otherwise, connect the TIPI-32K to the console and power it on. Let the PI finish booting, only takes a minute.
 
 **Note: Do NOT remove power from the PI without shutting down the PI first. (covered later)
 
-You do not need a monitor or keyboard attached to the PI, but it can be helpful.  SSH'ing into the Pi can serve the same purpose, but will not be possible until the Wifi is setup on the pi.
+You do not need a monitor or keyboard attached to the PI, but it can be helpful.  SSH'ing into the Pi can serve the same purpose, but will not be possible until after the Wifi is setup on the Pi.
 
 ### First Use
 
