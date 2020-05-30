@@ -14,8 +14,9 @@ The Raspberry Pi ZeroW can get power either from the TIPI/console or externally.
 * To power the Pi external, connect power to the rear Micro USB connector on the PI.  I recommend [this adapter]( https://www.amazon.com/gp/product/B01C6031MA).
 
 ### Q: How do I connect a wireless mouse to the TIPI-32Ki?
-* Connect the mouse dongle to the front Micro USB connector on the PI.This requries a right angle adaprer and an Micro USB to OTG USB adapers.  I recommend this [right angle adapter]( https://www.amazon.com/gp/product/B01C6031MA), and this [OTG adapter](https://www.amazon.com/gp/product/B015GZOHKW).  
+* Connect the mouse dongle to the front Micro USB connector on the PI.This requires a right angle adapter and an Micro USB to OTG USB adapters.  I recommend this [right angle adapter]( https://www.amazon.com/gp/product/B01C6031MA), and this [OTG adapter](https://www.amazon.com/gp/product/B015GZOHKW).  
 
-
+### Q: Does the TIPI-32K work with the 1MB SAMS card
+Yes, but you will have to disable the TIPI-32K's internal ram by setting the CRUBASE to >1800 or higher.  This is done by placing the rear most CRUBASE header.  
 
 
