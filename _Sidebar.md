@@ -3,9 +3,8 @@
 ### Usage:
 
 * [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
-* Raspberry-PI-Hardware 
-* Raspberry-PI-configuration
-* FAQ
+* [Raspberry-PI-hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware)
+* [FAQ](https://github.com/jgparker/tipi/wiki/FAQ)
 * [Downloads](https://github.com/jgparker/tipi/wiki/Downloads)
 
 ### Details:
