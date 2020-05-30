@@ -9,13 +9,16 @@ For all things related to the normal TIPI, see Jedimatt42's wiki
 
 What is TIPI/32?
 
-TIPI/32k is a Version of the original TIPI designed to fit in the TI-99 speech synthesizer housing.  It combines both the sideport TIPI and the sideport 32K memory expansion.  
+TIPI/32k is a Version of the original TIPI designed by Jedimatt42 and Electriclab, but modified to fit in the TI-99/4 speech synthesizer housing.  It combines both the sideport TIPI and the sideport 32K memory expansion.  The primary Goals of this version are to
 
-Models:
+* Make a smaller, neater package for the TIPI, fitting into the original TI-99/4 look and feel.  
+* Reduce cost of the TIPI by integrating the TIPI and 32K cards, and by designing for low cost production
+* 
 
-    J-Data's combined TIPI/32K - specific info: https://github.com/jgparker/tipi/wiki
-    sideport model is available requiring a Jedimatt42 style 32k adapter, or something with equivalent header connector such as the sideport SAMS memory adapter.
-    Peripheral Expansion Box board is available, called TipiPEB.
+Configurations:
+J-Data's combined TIPI/32K - specific info: https://github.com/jgparker/tipi/wiki
+sideport model is available requiring a Jedimatt42 style 32k adapter, or something with equivalent header connector such as the sideport SAMS memory adapter.
+Peripheral Expansion Box board is available, called TipiPEB.
 
 Getting Started (Start Here!!!)
 
