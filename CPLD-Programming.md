@@ -35,11 +35,14 @@ JTAG pin 	purpose 	RPi GPIO
 9 	TDI 	15
 Power
 
-Plug your TIPI board back into the PEB, and turn it on. Let your computer boot, and become idle, like sitting at an MDOS prompt or the TI title screen.
-Download .jed file
+![Cpld](https://atariage.com/forums/uploads/monthly_2020_05/20200506_155240.jpg.3bc740b6adb3e005b18940be90f3c3cb.jpg)
 
-wget https://www.jedimatt42.com/downloads/tipi_cpld.zip
-unzip tipi_cpld.zip
+Plug your Pi int the TIPI/32K board and power it on, either through the microUSB or from the console. Let your Pi boot, and become idle.  Log into the pi, either with a keyboard and monitor or by SSH’ing into the Pi’s IP address.
+
+Download the unique CPLD JEDEC file from here:  .jed[tipi-32k_top-v1.jed](https://github.com/jedimatt42/tipi/blob/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed)
+
+> wget https://www.jedimatt42.com/downloads/tipi_cpld.zip
+> unzip tipi_cpld.zip
 
 You should have a file named tipi_top.jed
 Program the CPLD
