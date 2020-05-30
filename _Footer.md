@@ -1,0 +1,1 @@
+[TIPI/32K - Community Development/Support Forum](https://atariage.com/forums/topic/304361-tipi-in-a-speech-synthesizer-housing/)
