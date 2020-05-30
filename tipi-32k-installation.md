@@ -1,18 +1,17 @@
-## TIPI-32K Installation
-
 ### TIPI-32K prerequisites:
 
 * TIPI-32K board
-* Your own Raspberry PI Zero W (with TIPI/32K specific header and optional power header added)
+* Your own Raspberry PI Zero W (with TIPI/32K specific header and optional power header)
 * SD-card with Jedimatt42's SD-Card image flashed ( instructions on his Wiki )
-* Suitable power supply for TIPI and/or Raspberry Pi (Both Optional, Pi uUSB supplies work well).    
+* Suitable power supply for Raspberry Pi (Optional, any Mico USB supply works well).    
 * A good used Speech Synthesizer housing or 3D printed housing (Optional)
 
-A board to board header is included for the Pi to connect the PI to the TIPI board.
+The appropriate board to board header is included for the Pi to connect the PI to the TIPI board.
+A 2x2 header is also include, which can be used to input power from the TIPI to the Pi for the 100% wireless option.
 
 Determine CRUBASE
 
-The TIPI-32K ships (if built by J-DAT) with the CRUBASE set to >1000 ( no cru jumper set )
+The TIPI-32K ships (if built by J-DATA) with the CRUBASE set to >1000 ( no cru jumper set )
 
 The first thing you need to do is know your system hardware. What CRUBASE do each of your existing peripherals use?
 
@@ -25,7 +24,7 @@ Setup the micro-sd
 
 Download the SD Card Image for your Raspberry PI. The image should work on both a Raspberry PI 3, and a PI Zero W. It is based on the raspbian image, with the TIPI services pre-installed, along with optimized use of ramdisk to extend SD card life.
 
-The SD Card Image is on my Downloads page in the TIPI section.
+The SD Card Image is on my Downloads page in Jedimatt42's TIPI Wiki.
 
 Flash the SD Card Image to a 2GB or greater micro-sd card. I would recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
 Connect to the PI
