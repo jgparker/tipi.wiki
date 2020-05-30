@@ -2,8 +2,7 @@
 
 For setting up your TIPI/32K board:
 
-* [tipi-sdimage-buster-1.43.zip](https://www.jedimatt42.com/downloads/tipi-sdimage-buster-1.43.zip) - (4GB image) - TIPI Raspberry PI PI Zero W SD - Card Image (2019-11-03). SD Card includes:
-
+* [tipi-sdimage-buster-1.43.zip](https://www.jedimatt42.com/downloads/tipi-sdimage-buster-1.43.zip) - (4GB image) - TIPI Raspberry PI PI Zero W SD - Card Image (2019-11-03). 
 This is unchanged from standard TIPI.  Modifications available at github/jedimatt42
 
 For building or upgrading a TIPI:
