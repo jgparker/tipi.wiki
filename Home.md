@@ -1,17 +1,17 @@
 # Welcome to the TIPI/32K wiki!
 
-This Wiki cover items specific to the TIPI/32K designed to fit in the Speech Synthesizer housing.
+This Wiki cover items specific to the TIPI/32K version of the TIPI.
 For all things common to the normal TIPI, please see [Jedimatt42's TIPI wiki](https://github.com/jedimatt42/tipi/wiki).  This Wiki is still very much a work in progress, but I will update and refine as quickly as I can.  
 
 [https://github.com/jedimatt42/tipi/wiki](https://github.com/jedimatt42/tipi/wiki)
 
 What is TIPI/32?
 
-TIPI/32k is a Version of the original TIPI designed by Jedimatt42 and Electriclab, but modified to fit in the TI-99/4 speech synthesizer housing.  It combines both the sideport TIPI and the sideport 32K memory expansion.  The primary Goals of this version are to
+TIPI/32k is a Version of the original TIPI designed by Jedimatt42 and ElectricLab, but modified to fit in the TI-99/4 speech synthesizer housing.  It combines both the sideport TIPI and the sideport 32K memory expansion into a single PCB.  The primary Goals of this version are to:
 
-* Make a smaller, neater package for the TIPI, fitting into the original TI-99/4 look and feel.  
-* Reduce cost of the TIPI by integrating the TIPI and 32K cards, and by designing for low cost production
-* Have fun with the TIPI, 
+* Make a smaller, neater package for the TIPI, fitting nicely into the original TI-99/4 look and feel.  
+* Reduce cost of the TIPI by integrating the TIPI and 32K cards, using the Pi ZeroW and by designing for low cost production.
+* Have fun with the TIPI, and getting the TIPI in the hands of more of us casual TI-99/4A users.
 
 Getting Started (Start Here!!!)
 
@@ -19,18 +19,16 @@ TIPI/32K Installation
 
 Info Links
 
-Source code - Jump in! Or just browse to understand.
+[Design Files - Jump in! Or just browse to understand.](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech)
 
-Atariage Support Thread
-
-Atariage Development Thread
+[Atariage Development/ Support Thread](https://atariage.com/forums/topic/304361-tipi-in-a-speech-synthesizer-housing/)
 
 ## Where to buy
 
-Buy assembled at ArcadeShopper
+[Buy assembled at ArcadeShopper](https://www.arcadeshopper.com/wp/?page_id=11#!/Combo-32k-TIPI-pcb-PREORDER/p/202179717/category=51383217)
 
 You may provide your own Raspberry PI Zero W, micro-sd card, 
-and 2.5amp or greater power supply to the Raspberry PI, or source them from ArcadeShopper
+and 2.5amp or greater power supply to the Raspberry PI, or source them from [ArcadeShopper](https://www.arcadeshopper.com)
 
 ## To build it yourself
 
@@ -40,7 +38,7 @@ To build a TIPI32K board yourself you'll need:
 * An EPROM programmer
 * A place to fab pc boards
 * All parts in the BOM
-* A good Soldering Iron (How good depends if if you solder the SMT parts yourself or not)
+* A good Soldering Iron (How good depends if if you want solder the SMT parts yourself or not)
 
 The design files are in github under the hardware folder for this specific project. They are in KiCad format. You can install KiCad, if you want ot modify gerbers (for a new vendor), and review the schematic and pc board layout as well as the parts mapping for the BOM. 
 
