@@ -7,7 +7,7 @@
 * Which-PI 
 * Raspberry-PI-configuration
 * FAQ
-* Downloads
+* [Downloads](https://github.com/jgparker/tipi/wiki/Downloads)
 * Why-TIPI-32K
 
 ### Details:
