@@ -3,21 +3,15 @@
 ### Usage:
 
 * [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
-* TIPI-to-PI-Connection
-* Which-PI 
+* Raspberry-PI-Hardware 
 * Raspberry-PI-configuration
 * FAQ
 * [Downloads](https://github.com/jgparker/tipi/wiki/Downloads)
-* Why-TIPI-32K
 
 ### Details:
 
-### Devices
-* crubase
-* Design
-* Services
-* TIPI-Protocol
-* Troubleshooting
-* tipi-23k-BOM
-* CPLD-Programming-With-PI
+* [crubase](https://github.com/jgparker/tipi/wiki/crubase)
+* [Troubleshooting](https://github.com/jgparker/tipi/wiki/Troubleshooting)
+* [TIPI-32K-Build](https://github.com/jgparker/tipi/wiki/TIPI-32K-Build)
+* [CPLD-Programming](https://github.com/jgparker/tipi/wiki/CPLD-Programming)
 
