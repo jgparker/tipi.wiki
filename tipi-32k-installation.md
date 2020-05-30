@@ -12,9 +12,9 @@ A 2x2 header is also include, which can be used to input power from the TIPI to 
 
 ### Determine CRUBASE
 
-The TIPI-32K ships (if built by J-DATA) with the CRUBASE set to >1000 (no cru jumper set).  
-This should work fine for most applications.  
-For a common card CRU chart go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase)
+The TIPI-32K ships (if built by J-DATA) with the CRUBASE set to >1000 (no cru jumper set).  This should work fine for most applications.  For a common card CRU chart go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase)
+
+One unique feature of the TIPI/32K is the ability to disable the internal 32K RAM expansion, this is done to allow the use of external memory, such as a PEB 32K card, or a 1 MB SAMS sidecar, and is disabled by selecting an CRUBASE of >1800 or higher.  This means the right most jumper is placed.  When in this mode, the external RAM is used in place of the internal RAM IC. 
 
 ### Setup the micro-sd
 
