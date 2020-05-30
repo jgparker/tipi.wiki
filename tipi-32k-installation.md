@@ -1,59 +1,54 @@
-### TIPI-32K prerequisites:
+## TIPI-32K Installation prerequisites:
 
 * TIPI-32K board
-* Your own Raspberry PI Zero W (with TIPI/32K specific header and optional power header)
-* SD-card with Jedimatt42's SD-Card image flashed ( instructions on his Wiki )
+* Raspberry PI Zero W with TIPI/32K specific header 
+(pins 31-40 backside) and optional power header Pins 2 or 4 topside)
+* SD-card with Jedimatt42's SD-Card image flashed ( instructions on his Wiki)
 * Suitable power supply for Raspberry Pi (Optional, any Mico USB supply works well).    
-* A good used Speech Synthesizer housing or 3D printed housing (Optional)
+* A good used Speech Synthesizer or 3D printed housing (Optional)
 
-The appropriate board to board header is included for the Pi to connect the PI to the TIPI board.
-A 2x2 header is also include, which can be used to input power from the TIPI to the Pi for the 100% wireless option.
+The appropriate board to board header is included with the TIPI/32K baord for the Pi to  TIPI connection.
+A 2x2 header is also include, which can be used to input power from the TIPI to the Pi for the wireless option.
 
-Determine CRUBASE
+### Determine CRUBASE
 
-The TIPI-32K ships (if built by J-DATA) with the CRUBASE set to >1000 ( no cru jumper set )
+The TIPI-32K ships (if built by J-DATA) with the CRUBASE set to >1000 (no cru jumper set).  
+This should work fine for most applications.  
+For a common card CRU chart go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase)
 
-The first thing you need to do is know your system hardware. What CRUBASE do each of your existing peripherals use?
+### Setup the micro-sd
 
-For a common card CRU chart go here: CRUBASE
+Download the SD Card Image for your Raspberry PI. The image works on both a Raspberry PI 3, and a PI Zero W. 
 
-If you are hooked up a PEB, or have other expansions, determine the best CRUBASE for you usage. The CRUBASE must be unique amongst your other peripherals.
+The SD Card Image is on my download page or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.
 
-If you just have a speech synthesizer, it does not use a crubase, so leave TIPI at >1000 for maximum functionality. 
-Setup the micro-sd
+Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
 
-Download the SD Card Image for your Raspberry PI. The image should work on both a Raspberry PI 3, and a PI Zero W. It is based on the raspbian image, with the TIPI services pre-installed, along with optimized use of ramdisk to extend SD card life.
+### Connect to the PI
 
-The SD Card Image is on my Downloads page in Jedimatt42's TIPI Wiki.
+Carefully follow the details on the Raspberry-PI-Hardware page for details and illustrations on how the board to board connector is placed, and who to connect the TIPI/32K and Raspberry PI.
 
-Flash the SD Card Image to a 2GB or greater micro-sd card. I would recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
-Connect to the PI
+Now plug the Pi ZeroW into the TIPI/32K board. If you are goint to power the PI off the TIPI, connect the jumper from the TIPI/32K to Pin 2 or 4 of the Pi.  I the pi will be powered exteranlly, Jumper sould not be placed and a suitable Micro USB power supply should be used.  I recomend the ones with an in-line power switch to ease power cycling when needed.  
 
-Carefully follow the details on the TIPI-to-PI-Wiring page for pinouts and illustrations depicting proper wiring between the TIPI board and the Raspberry PI.
+### Power up the PI
 
-Warning, connecting to Raspberry PI pins 2 & 4 will destroy the CPLD on the TIPI pcb
-Connect to the TI-99/4A
-
-Now plug the TIPI board into your 32K board. Make sure the 32K board power jumper is set to 'ext', and that a proper tip positive 5 volt power supply is used with the 32k board.
-Power up the PI
-
-Attach the power cable to the PI. It will boot. PI's don't have power switches. Let the PI finish booting, only takes a minute.
+If used, attach the power cable to the PI. It will boot. PI's don't have power switches. Let the PI finish booting, only takes a minute.
 
 **Note: Do NOT remove power from the PI without shutting down the PI first. (covered later)
 
-You do not need a monitor or keyboard attached to the PI.
-First Use
+You do not need a monitor or keyboard attached to the PI, but it can be helpful.  SSH'ing into the Pi can serve the same purpose, but will not be possible until the Wifi is setup on the pi.
+
+### First Use
 
 Turn on your 4A. You should see a traditional title screen.
-Setup WiFi with TIPICFG
+
+### Setup WiFi with TIPICFG
 
 The image contains a configuration tool, in the form of an EA5 program image:
 
-TIPI.TIPICFG
+Load TIPI.TIPICFG by going to TI BASIC and entering:
 
-Load this program by going to TI BASIC and entering:
-
-CALL TIPI
+`CALL TIPI`
 
 Upon load, it will read the PI.STATUS file, and PI.CONFIG file, and present some interesting bits. Initially you won't have an IP address unless you used ethernet. The drive mappings will be blank, as well as the wifi settings.
 
@@ -75,38 +70,38 @@ You can ssh into the Raspberry PI, and use raspi-config to extend the partion to
 
 Login to the raspberry PI from your TI by going into TI BASIC and entering:
 
-CALL TIPI("TIPI.NET.TELNET")
+`CALL TIPI("TIPI.NET.TELNET")`
 
 At the HOST and PORT prompt, enter localhost and 23
 
-HOST: localhost
-PORT: 23
+`HOST: localhost`
+`PORT: 23`
 
 You will be brought to a login prompt. The user name is 'tipi' and password is 'tipi'
 
 Now to grow the file system. The sudo command will prompt you for your password again before executing the command with 'root' user privilege. This is the password for the 'tipi' user.
 
-sudo raspi-config --expand-rootfs
+`sudo raspi-config --expand-rootfs`
 
 It will finish, and show some mount errors, and ask you to reboot. Enter:
 
-sudo reboot now
+`sudo reboot now`
 
 The TI will lock up with the TIPI light on. Power off the TI. Now just wait about a minute, and you should be ready.
 
 If you want to check that the root filesystem grew correctly, you can log back in using the TELNET client, and use the following command:
 
-df -k .
+`df -k .`
 
-Transfering files
+### Transfering files
 
 There is an early web administration interface at:
 
-http://<ip-address>:9900
+`http://<ip-address>:9900`
 
 To get your TIPI's IP address, go back to TI BASIC and run TIPICFG by entering:
 
-CALL TIPI
+`CALL TIPI`
 
 The IP address should be shown near the upper right. Now you can compose the url in your browser's address bar.
 
