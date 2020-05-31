@@ -30,7 +30,7 @@ The JTAG port on the TIPI-32K board has the following pinout:
 2 4 6 8 10
 1 3 5 7  9
 ```
-The Raspberry Pi IO port hase the following pinout:
+The Raspberry Pi IO port has the following pinout:
 
 ```
 2 4 6 8 10 12 14 16 18 20 ...
