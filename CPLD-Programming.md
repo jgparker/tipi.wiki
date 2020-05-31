@@ -51,9 +51,9 @@ Plug your Pi int the TIPI/32K board and power it on, either through the microUSB
 
 ### CPLD JEDEC file
 
-Download the unique CPLD JEDEC file from here:  [tipi-32k_top-v1.jed](https://github.com/jedimatt42/tipi/blob/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed)
+Download the unique CPLD JEDEC file from here:  [tipi-32k_top-v1.jed](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed)
 
-`wget https://github.com/jedimatt42/tipi/blob/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed`
+`wget https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed`
 
 You should have a file named tipi-32k_top-v1.jed
 
@@ -102,4 +102,4 @@ Success! Verify time 1293.9 ms
 
 ### Cleanup
 
-You should be able to test now. Once you are satisfied, power down the PEB, remove the TIPI board, remove the JTAG wires, and then put things back the way you had before this process.
+You should be able to test now. Once you are satisfied, power down the TIPI and the Pi and remove the JTAG wires if you like (TIPI-32K will work fine with the wires left in place) and then put things back the way you had before this process.  
