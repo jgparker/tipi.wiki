@@ -19,9 +19,11 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 
 Getting Started:
 
-[TIPI/32K Installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
-
 [Raspberry PI hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware)
+
+[Speech-housing-install](https://github.com/jgparker/tipi/wiki/Speech-housing-install)
+
+[TIPI/32K Installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
 
 [FAQ](https://github.com/jgparker/tipi/wiki/FAQ)
 
