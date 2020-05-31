@@ -13,7 +13,9 @@ To install on your Raspberry PI, first log in to the Pi as user 'tipi' (default 
 ### Add repo and key
 
 `curl https://apt.matrix.one/doc/apt-key.gpg | sudo apt-key add -`
+
 `echo "deb https://apt.matrix.one/raspbian $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/matrixlabs.list`
+
 `sudo apt-get update`
 
 ### install package
@@ -24,8 +26,8 @@ To install on your Raspberry PI, first log in to the Pi as user 'tipi' (default 
 
 The JTAG port on the TIPI-32K board have the following pinout:
 
-`2 4 6 8 10`
-`1 3 5 7 9`
+`2 4 6 8 10
+1 3 5 7 9`
 
 Connect the TIPI JTAG connector to the Raspberry PI as follows:
 
