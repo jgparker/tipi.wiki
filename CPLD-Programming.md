@@ -14,9 +14,7 @@ To install on your Raspberry PI, first log in to the Pi as user 'tipi' (default 
 
 ```
 curl https://apt.matrix.one/doc/apt-key.gpg | sudo apt-key add -
-
 echo "deb https://apt.matrix.one/raspbian $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/matrixlabs.list
-
 sudo apt-get update
 ```
 
@@ -73,6 +71,7 @@ Feedback on success/failure/enhancement requests:
 	http://sourceforge.net/mail/?group_id=170565 
 Check Sourceforge for updates:
 	http://sourceforge.net/projects/xc3sprog/develop
+
 JTAG loc.:   0  IDCODE: 0x59608093  Desc:                      XC95144XL Rev: E  IR length:  8
 ```
 
