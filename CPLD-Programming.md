@@ -20,7 +20,9 @@ sudo apt-get update
 
 ### install package
 
-`sudo apt install matrixio-xc3sprog`
+```
+sudo apt install matrixio-xc3sprog
+```
 
 ### Wiring
 
@@ -57,7 +59,9 @@ Plug your Raspberry Pi into the TIPI/32K board and power both the PI and the TIP
 
 Download the unique CPLD JEDEC file from here:  [tipi-32k_top-v1.jed](http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed)
 
-`wget http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed`
+```
+wget http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed
+```
 
 You should have a file named tipi-32k_top.jed
 
@@ -65,7 +69,9 @@ You should have a file named tipi-32k_top.jed
 
 Test that the JTAG chain recognizes the CPLD
 
-`sudo xc3sprog -c sysfsgpio_creator`
+```
+sudo xc3sprog -c sysfsgpio_creator
+```
 
 You should see something like:
 
@@ -83,7 +89,9 @@ JTAG loc.:   0  IDCODE: 0x59608093  Desc:                      XC95144XL Rev: E 
 
 ### Program the CPLD
 
-sudo xc3sprog -v -c sysfsgpio_creator -p 0 tipi-32k_top-v1.jed:w`
+```
+sudo xc3sprog -v -c sysfsgpio_creator -p 0 tipi-32k_top.jed:w
+```
 
 When it is complete you should see something like this (not exactly):
 
@@ -107,4 +115,4 @@ Success! Verify time 1293.9 ms
 
 ### Cleanup
 
-You should be able to test now. Once you are satisfied, power down the TIPI and the Pi and remove the JTAG wires if you like (TIPI-32K will work fine with the wires left in place) and then put things back the way you had before this process.  
+You should be able to test your TIPI now. Once you are satisfied, power down the TIPI and the Pi and remove the JTAG wires if you like (TIPI-32K will work fine with the wires left in place) and then put things back the way you had before this process.  
