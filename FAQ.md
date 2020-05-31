@@ -17,8 +17,8 @@ A: The Raspberry Pi ZeroW can get power either from the TIPI/console or external
 
 Options for shutting down the PI include before console shut down:
 * Run "CALL TIPI" from basic and then pres 'H' to halt the PI.
-* From the TIPI's web interface "http://tipi:9900/", got the the 'My TIPI' and 'Shutdown RPi' option in the menu.
-* From the Pi's console (SSH or monitor and keyboard) login as 'tipi' (password ‘tipi’) and execute 'sudo shutdown now'
+* From the TIPI's web interface "http://tipi:9900/", go to the the 'My TIPI' and 'Shutdown RPi' option in the menu.
+* From the Pi's Linux console (SSH or monitor and keyboard) login as 'tipi' (password ‘tipi’) and execute 'sudo shutdown now'
 
 If you want to run power to the Pi external in the speech synthesizer housing, try using this [right angle adapter]( https://www.amazon.com/gp/product/B01C6031MA), and cut a hole in the back of the case.  You’ll need to trim the corner a little due to interference with an internal rib, but its very workable. 
 
