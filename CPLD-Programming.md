@@ -26,12 +26,13 @@ To install on your Raspberry PI, first log in to the Pi as user 'tipi' (default 
 
 The JTAG port on the TIPI-32K board have the following pinout:
 
-`2 4 6 8 10
-1 3 5 7 9`
+```2 4 6 8 10
+1 3 5 7 9```
 
 Connect the TIPI JTAG connector to the Raspberry PI as follows:
 
 | JTAG pin | purpose | RPi GPIO |
+| --- | --- | --- |
 | 1 | TCK | 11 |
 | 2 | GND  | 9 |
 | 3 | TDO | 13 |
@@ -60,14 +61,14 @@ Test that the JTAG chain recognizes the CPLD
 
 You should see:
 
-`[sudo] password for tipi: `
-`XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux`
-`Free software: If you contribute nothing, expect nothing!`
-`Feedback on success/failure/enhancement requests:`
-	`http://sourceforge.net/mail/?group_id=170565 `
-`Check Sourceforge for updates:`
-	`http://sourceforge.net/projects/xc3sprog/develop`
-`JTAG loc.:   0  IDCODE: 0x59608093  Desc:                      XC95144XL Rev: E  IR length:  8`
+```[sudo] password for tipi: 
+XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux
+Free software: If you contribute nothing, expect nothing!
+Feedback on success/failure/enhancement requests:
+	http://sourceforge.net/mail/?group_id=170565 
+Check Sourceforge for updates:
+	http://sourceforge.net/projects/xc3sprog/develop
+JTAG loc.:   0  IDCODE: 0x59608093  Desc:                      XC95144XL Rev: E  IR length:  8```
 
 ### Program the CPLD
 
@@ -75,21 +76,21 @@ You should see:
 
 When it is complete you should see something like this (not exactly):
 
-`XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux`
-`Free software: If you contribute nothing, expect nothing!`
-`Feedback on success/failure/enhancement requests:`
-	`http://sourceforge.net/mail/?group_id=170565 `
-`Check Sourceforge for updates:`
-	`http://sourceforge.net/projects/xc3sprog/develop`
+```XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux
+Free software: If you contribute nothing, expect nothing!
+Feedback on success/failure/enhancement requests:
+	http://sourceforge.net/mail/?group_id=170565 
+Check Sourceforge for updates:
+	http://sourceforge.net/projects/xc3sprog/develop
 
-`Using built-in device list`
-`Using built-in cable list`
-`JTAG chainpos: 0 Device IDCODE = 0x59608093	Desc: XC95144XL`
-`Device is blank`
-`Programming Sector 107.                            `
-`Programming  time 14004.0 ms`
-`Verify Sector 107`
-`Success! Verify time 1293.9 ms`
+Using built-in device list
+Using built-in cable list
+JTAG chainpos: 0 Device IDCODE = 0x59608093	Desc: XC95144XL
+Device is blank
+Programming Sector 107.                
+Programming  time 14004.0 ms
+Verify Sector 107
+Success! Verify time 1293.9 ms```
 
 ### Cleanup
 
