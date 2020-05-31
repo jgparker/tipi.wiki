@@ -21,3 +21,5 @@ All files required to do the PCB build and SMT assembly at the PCB Proto house (
 I source the remaining non-SMT parts from DigiKey, and ebay.   You can find a complete [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls) with links to the vendors in the TIPI/32k hardware repository.
 
 The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I can add more detail and picture if needed.  
+
+(Probably need to add something on how to quickly and precisely bend the leads on the card edge connector for soldering. Need some pictures first.  Hint, you need to place the TIPI/32K PCB on a flat plate 0.150" high to get the connector (not on the plate) centered on the PCB, and then bend the leads in the middle on to the PCB with a screw driver.)
