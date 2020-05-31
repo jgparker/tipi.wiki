@@ -8,7 +8,7 @@ The only required modification is to install the appropriate board to board conn
 
 ![Samtec](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTMwXzE3MTUxNC5qcGcqZjIzMmUyZGMwNzEyM2Q3OGU2MmVmZWI4MmYwMDViNDM)
 
-I recommend using the [Samtec ESQ-105-23-T-D](https://www.digikey.com/product-detail/en/samtec-inc/ESQ-105-23-T-D/SAM12520-ND/6692284)  as it is just the right height to make the Pi's SD card accessible from the speech synthesizer door.  
+I recommend using the [Samtec ESQ-105-23-T-D](https://www.digikey.com/product-detail/en/samtec-inc/ESQ-105-23-T-D/SAM12520-ND/6692284)  as it is just the right height to make the Pi's SD card accessible from the speech synthesizer door.  This connector come with the TIPI/32K board.
 
 ![Door](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTMwXzE3MTUzNy5qcGcqZjczMzY3ZTU1NmIxNzUwOGY3YzI1YjM5ODMzYzA2Yjk)
 
