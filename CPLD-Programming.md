@@ -35,27 +35,27 @@ The JTAG port on the TIPI-32K board have the following pinout:
 
 Connect the TIPI JTAG connector to the Raspberry PI as follows:
 
-| JTAG pin | purpose | RPi GPIO |
-| --- | --- | --- |
-| 1 | TCK | 11 |
-| 2 | GND  | 9 |
-| 3 | TDO | 13 |
-| 5 | TMS | 7 |
-| 9 | TDI | 15 |
+| JTAG pin | purpose | RPi GPIO | Color in Pic |
+| --- | --- | --- | --- |
+| 1 | TCK | 11 | Red |
+| 2 | GND  | 9 | Brown |
+| 3 | TDO | 13 | Orange |
+| 5 | TMS | 7 | Yellow |
+| 9 | TDI | 15 | Green |
 
 ![Cpld](https://atariage.com/forums/uploads/monthly_2020_05/20200506_155240.jpg.3bc740b6adb3e005b18940be90f3c3cb.jpg)
 
 ### Power
 
-Plug your Pi int the TIPI/32K board and power it on, either through the microUSB or from the console. Let your Pi boot, and become idle.  Log into the pi, either with a keyboard and monitor or by SSH’ing into the Pi’s IP address.
+Plug your Pi int the TIPI/32K board and power it on, either through the micro USB or from the console. Let your Pi boot, and become idle.  Log into the pi, either with a keyboard and monitor or by SSH’ing into the Pi’s IP address.
 
 ### CPLD JEDEC file
 
-Download the unique CPLD JEDEC file from here:  [tipi-32k_top-v1.jed](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed)
+Download the unique CPLD JEDEC file from here:  [tipi-32k_top-v1.jed](http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed)
 
-`wget https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed`
+`wget http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed`
 
-You should have a file named tipi-32k_top-v1.jed
+You should have a file named tipi-32k_top.jed
 
 ### Program the CPLD
 
