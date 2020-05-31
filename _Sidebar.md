@@ -4,6 +4,7 @@
 
 * [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
 * [Raspberry-PI-hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware)
+* [Speech-housing-install](https://github.com/jgparker/tipi/wiki/Speech-housing-install)
 * [FAQ](https://github.com/jgparker/tipi/wiki/FAQ)
 * [Downloads](https://github.com/jgparker/tipi/wiki/Downloads)
 * [Troubleshooting](https://github.com/jgparker/tipi/wiki/Troubleshooting)
