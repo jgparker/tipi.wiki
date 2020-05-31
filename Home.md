@@ -21,6 +21,10 @@ Getting Started:
 
 [TIPI/32K Installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
 
+[Raspberry PI hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware)
+
+[FAQ](https://github.com/jgparker/tipi/wiki/FAQ)
+
 [Design Files - Jump in! Or just browse to understand.](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech)
 
 [Atariage Development/ Support Thread](https://atariage.com/forums/topic/304361-tipi-in-a-speech-synthesizer-housing/)
