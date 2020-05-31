@@ -2,7 +2,7 @@
 
 To build a TIPI-32K assembly, you'll need:
  
-* A method to program the Xilinx CPLD (either using a Raspberry pie and 5 jumper wires or Xilinx CPLD programming cable)
+* A method to program the Xilinx CPLD (either [using a Raspberry pie](https://github.com/jgparker/tipi/wiki/CPLD-Programming) and 5 jumper wires or Xilinx CPLD programming cable)
 * An EPROM programmer (TL866 is a good low cost choice)
 * A place to fab PCB boards and possibly do the SMT assembly (I use jlcpcb.com)
 * To purchase all parts in the [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls)
