@@ -3,18 +3,18 @@
 * TIPI-32K board
 * Raspberry PI Zero W with TIPI/32K specific header 
 (pins 31-40 backside) and optional power header Pins 2 or 4 topside)
-* SD-card with Jedimatt42's SD-Card image flashed ( instructions on his Wiki)
-* Suitable power supply for Raspberry Pi (Optional, any Mico USB supply works well).    
+* SD-card with Jedimatt42's SD-Card image flashed (instructions below and on the TIPI Wiki)
+* Suitable power supply for Raspberry Pi (Optional, any Mico USB 5v supply should work).    
 * A good used Speech Synthesizer or 3D printed housing (Optional)
 
-The appropriate board to board header is included with the TIPI/32K baord for the Pi to  TIPI connection.
+A suitable board to board connector is included with the TIPI/32K baord for the Pi to  TIPI connection.
 A 2x2 header is also include, which can be used to input power from the TIPI to the Pi for the wireless option.
 
 ### Determine CRUBASE
 
-The TIPI-32K ships (if built by J-DATA) with the CRUBASE set to >1000 (no cru jumper set).  This should work fine for most applications.  For a common card CRU chart go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase)
+The TIPI-32K ships (if built by J-Data) with the CRUBASE set to >1000 (no cru jumper set).  This should work fine for most applications.  For a common card CRU chart go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase)
 
-One unique feature of the TIPI/32K is the ability to disable the internal 32K RAM expansion, this is done to allow the use of external memory, such as a PEB 32K card, or a 1 MB SAMS sidecar, and is disabled by selecting an CRUBASE of >1800 or higher.  This means the right most jumper is placed.  When in this mode, the external RAM is used in place of the internal RAM IC. 
+The TIPI/32K has the ability to disable the internal 32K RAM.  This is done to allow the use of external memory, such as a PEB 32K card, or a 1 MB SAMS sidecar.  Its disabled by selecting an CRUBASE of >1800 or higher.  This means the right most jumper is placed.  When in this mode, the external RAM will used in place of the internal RAM.
 
 ### Setup the micro-sd
 
@@ -26,15 +26,15 @@ Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using E
 
 ### Connect to the PI
 
-Carefully follow the details on the [Raspberry-PI-Hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware) page for details and illustrations on how the board to board connector is installed, and how to connect the TIPI/32K and Raspberry PI.
+See the [Raspberry-PI-Hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware) page for details on the board to board connector installation and how to connect the TIPI/32K and Raspberry PI.
 
-Now plug the Pi ZeroW into the TIPI/32K board. If you are going to power the PI off the TIPI, connect the jumper from the TIPI/32K power tap to Pin 2 or 4 of the Pi.  If the pi will be powered externally, Jumper should not be placed and a suitable Micro USB power supply should be used.  I recommenced the Raspberry Pi power supplies with an in-line power switch to ease power cycling when needed.  
+Plug the Pi ZeroW into the TIPI/32K board with the SD card facing the front of the box.  If you’re powering the PI off the TIPI, connect the jumper from the TIPI/32K power tap to Pin 2 or 4 of the Pi.  If the pi will be powered externally, Jumper should not be placed and a suitable Micro USB power supply should be used.  I recommenced a Raspberry Pi power supplies with an in-line power switch to ease power cycling when needed.  
 
 ### Power up the PI
 
-If used, attach the power cable to the PI. It will boot. PI's don't have power switches. Otherwise, connect the TIPI-32K to the console and power it on. Let the PI finish booting, only takes a minute.
+If used, attach the power cable to the PI. It will boot. PI's don't have power switches. Connect the TIPI-32K to the console and power it on. Let the PI finish booting, only takes a minute.
 
-**Note: Do NOT remove power from the PI without shutting down the PI first. (covered later)
+**Note: Do NOT remove power from the PI without shutting down the PI first.  This is especially important if the pi is powered by the console. (covered later)
 
 You do not need a monitor or keyboard attached to the PI, but it can be helpful.  SSH'ing into the Pi can serve the same purpose, but will not be possible until after the Wifi is setup on the Pi.
 
