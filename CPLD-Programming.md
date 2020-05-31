@@ -1,90 +1,94 @@
 ## Programming the TIPI-32K CPLD with the Raspberry PI Zero-W (Needs updating)
 
-It is possible to program the CPLD if updates are released via the Raspberry PI. You will however require 5 jumper cables with single female to female connectors.
-Installing xc3sprog
+It's relatively easy to program the CPLD on the TIPI using the Raspberry PI, either for a newly build boards to to load any updates if needed.   All you need is 5 female to female jumper wires and access to the Pi's Linux prompt.  It can be done from the TI-99/4a console using telnet, but I recommend SSH'ing into the Pi using PuTTY for Windows or the equivolent, so you can easily cut and past the commands below into the terminal window.  
+
+### Installing xc3sprog
 
 There is a software package to program the .jed file from the Raspberry PI GPIO pins.
 
-xc3sprog
+[xc3sprog](https://github.com/matrix-io/xc3sprog)
 
-To install, on your Raspberry PI, as user 'tipi'
+To install, on your Raspberry PI, as user 'tipi' (default password is 'tipi')
 
-# Add repo and key
-curl https://apt.matrix.one/doc/apt-key.gpg | sudo apt-key add -
-echo "deb https://apt.matrix.one/raspbian $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/matrixlabs.list
-sudo apt-get update
+### Add repo and key
 
-# install package
-sudo apt install matrixio-xc3sprog
+`curl https://apt.matrix.one/doc/apt-key.gpg | sudo apt-key add -`
+`echo "deb https://apt.matrix.one/raspbian $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/matrixlabs.list`
+`sudo apt-get update`
 
-Wiring
+### install package
 
-The JTAG programming port on the TIPI board has the following pinout:
+`sudo apt install matrixio-xc3sprog`
 
-2 4 6 8 10
-1 3 5 7 9
+### Wiring
+
+The JTAG port on the TIPI-32K board have the following pinout:
+
+`2 4 6 8 10`
+`1 3 5 7 9`
 
 Connect the TIPI JTAG connector to the Raspberry PI as follows:
 
-(Note: the RPi numbers are pin count numbers and not the BCM chip numbers)
-JTAG pin 	purpose 	RPi GPIO
-1 	TCK 	11
-2 	GND 	9
-3 	TDO 	13
-5 	TMS 	7
-9 	TDI 	15
-Power
+| JTAG pin | purpose | RPi GPIO |
+| 1 | TCK | 11 |
+| 2 | GND  | 9 |
+| 3 | TDO | 13 |
+| 5 | TMS | 7 |
+| 9 | TDI | 15 |
 
 ![Cpld](https://atariage.com/forums/uploads/monthly_2020_05/20200506_155240.jpg.3bc740b6adb3e005b18940be90f3c3cb.jpg)
 
+### Power
+
 Plug your Pi int the TIPI/32K board and power it on, either through the microUSB or from the console. Let your Pi boot, and become idle.  Log into the pi, either with a keyboard and monitor or by SSH’ing into the Pi’s IP address.
 
-Download the unique CPLD JEDEC file from here:  .jed[tipi-32k_top-v1.jed](https://github.com/jedimatt42/tipi/blob/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed)
+### CPLD JEDEC file
 
-> wget https://www.jedimatt42.com/downloads/tipi_cpld.zip
-> unzip tipi_cpld.zip
+Download the unique CPLD JEDEC file from here:  [tipi-32k_top-v1.jed](https://github.com/jedimatt42/tipi/blob/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed)
 
-You should have a file named tipi_top.jed
-Program the CPLD
+`wget https://github.com/jedimatt42/tipi/blob/master/hardware/tipi-speech/ise/tipi-32k_top-v1.jed`
+
+You should have a file named tipi-32k_top-v1.jed
+
+### Program the CPLD
 
 Test that the JTAG chain recognizes the CPLD
 
-sudo xc3sprog -c sysfsgpio_creator
+`sudo xc3sprog -c sysfsgpio_creator`
 
 You should see:
 
-[sudo] password for tipi: 
-XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux
-Free software: If you contribute nothing, expect nothing!
-Feedback on success/failure/enhancement requests:
-	http://sourceforge.net/mail/?group_id=170565 
-Check Sourceforge for updates:
-	http://sourceforge.net/projects/xc3sprog/develop
+`[sudo] password for tipi: `
+`XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux`
+`Free software: If you contribute nothing, expect nothing!`
+`Feedback on success/failure/enhancement requests:`
+	`http://sourceforge.net/mail/?group_id=170565 `
+`Check Sourceforge for updates:`
+	`http://sourceforge.net/projects/xc3sprog/develop`
+`JTAG loc.:   0  IDCODE: 0x59608093  Desc:                      XC95144XL Rev: E  IR length:  8`
 
-JTAG loc.:   0  IDCODE: 0x59608093  Desc:                      XC95144XL Rev: E  IR length:  8
+### Program the CPLD
 
-Program the CPLD
+`sudo xc3sprog -v -c sysfsgpio_creator -p 0 tipi-32k_top-v1.jed:w`
 
-sudo xc3sprog -v -c sysfsgpio_creator -p 0 tipi_top.jed:w
+When it is complete you should see something like this (not exactly):
 
-When it is complete you should see:
+`XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux`
+`Free software: If you contribute nothing, expect nothing!`
+`Feedback on success/failure/enhancement requests:`
+	`http://sourceforge.net/mail/?group_id=170565 `
+`Check Sourceforge for updates:`
+	`http://sourceforge.net/projects/xc3sprog/develop`
 
-XC3SPROG (c) 2004-2011 xc3sprog project $Rev: 774 $ OS: Linux
-Free software: If you contribute nothing, expect nothing!
-Feedback on success/failure/enhancement requests:
-	http://sourceforge.net/mail/?group_id=170565 
-Check Sourceforge for updates:
-	http://sourceforge.net/projects/xc3sprog/develop
+`Using built-in device list`
+`Using built-in cable list`
+`JTAG chainpos: 0 Device IDCODE = 0x59608093	Desc: XC95144XL`
+`Device is blank`
+`Programming Sector 107.                            `
+`Programming  time 14004.0 ms`
+`Verify Sector 107`
+`Success! Verify time 1293.9 ms`
 
-Using built-in device list
-Using built-in cable list
-JTAG chainpos: 0 Device IDCODE = 0x59608093	Desc: XC95144XL
-Device is blank
-Programming Sector 107.                            
-Programming  time 14004.0 ms
-Verify Sector 107
-Success! Verify time 1293.9 ms
-
-Cleanup
+### Cleanup
 
 You should be able to test now. Once you are satisfied, power down the PEB, remove the TIPI board, remove the JTAG wires, and then put things back the way you had before this process.
