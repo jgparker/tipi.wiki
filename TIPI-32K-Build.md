@@ -12,7 +12,7 @@ To build a TIPI-32K assembly, you'll need:
 
 All PCB and CPLD design files are in the [Tipi github repository](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech).  The PCB design is in KiCad format. You can install KiCad (free) if you want to modify or just review the schematic and PCB layout.   
 
-If you want to build your own board assembly, I strongly recommend ordering the boards with SMT parts already placed.  This cuts the assembly time down from a couple of hours to 20 minutes or so.  Soldering the remaining through hole parts is considerably easier than the fine pitch surface mount parts as well. 
+If you want to build your own board assembly, I strongly recommend ordering the boards with SMT parts already placed.  This cuts the assembly time down from a few hours to 20 minutes or so.  Soldering the remaining through hole parts is considerably easier than the fine pitch surface mount parts as well. 
 
 All files required to do the PCB build and SMT assembly at the PCB Proto house (JLCPCB) are located at the [SMT](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech/gerbers/SMT%20files) directory on Github.  This includes the BOM, Placement file and Gerber files in proper format for direct uploading to the board house.  These can be used to do a very fast and economical PCB fab and SMT build at JLCPCB, or could be modified for builds at other proto PCB houses.  
 
