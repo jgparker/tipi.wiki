@@ -12,11 +12,11 @@ To install on your Raspberry PI, first log in to the Pi as user 'tipi' (default 
 
 ### Add repo and key
 
-`curl https://apt.matrix.one/doc/apt-key.gpg | sudo apt-key add -`
+```curl https://apt.matrix.one/doc/apt-key.gpg | sudo apt-key add -
 
-`echo "deb https://apt.matrix.one/raspbian $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/matrixlabs.list`
+echo "deb https://apt.matrix.one/raspbian $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/matrixlabs.list
 
-`sudo apt-get update`
+sudo apt-get update```
 
 ### install package
 
