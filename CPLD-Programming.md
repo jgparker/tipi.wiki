@@ -24,11 +24,17 @@ sudo apt-get update
 
 ### Wiring
 
-The JTAG port on the TIPI-32K board have the following pinout:
+The JTAG port on the TIPI-32K board has the following pinout:
 
 ```
 2 4 6 8 10
-1 3 5 7 9
+1 3 5 7  9
+```
+The Raspberry Pi IO port hase the following pinout:
+
+```
+2 4 6 8 10 12 14 16 18 20 ...
+1 3 5 7  9 11 13 15 17 19 ...
 ```
 
 Connect the TIPI JTAG connector to the Raspberry PI as follows:
