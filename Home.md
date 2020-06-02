@@ -15,7 +15,7 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 * Getting more TIPIs in the hands of us casual TI-99/4A users. 
 * Finally finding a use for that door on the speech synthesizer housing, and have some fun with a TIPI PCB design. 
 
-![TIPI/32K](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI3XzE0MDEwNy5qcGcqMTFiNDZiMzIzZmQ3NDU4YTU2MzYwNTA5MmQ2ZWQzYTM)
+![TIPI/32K](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_140107.jpg)
 
 ### Getting Started:
 
