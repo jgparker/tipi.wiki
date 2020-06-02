@@ -57,7 +57,7 @@ Plug your Raspberry Pi into the TIPI/32K board and power both the PI and the TIP
 
 ### CPLD JEDEC file
 
-Download the unique CPLD JEDEC file from here:  [tipi-32k_top-v1.jed](http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed)
+Download the unique CPLD JEDEC file from here:  [tipi-32k_top.jed](http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed)
 
 ```
 wget http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed
@@ -73,7 +73,8 @@ Test that the JTAG chain recognizes the CPLD
 sudo xc3sprog -c sysfsgpio_creator
 ```
 
-You should see something like:
+You should see something like this:
+(you’ll need to enter the ‘tipi’ password)
 
 ```
 [sudo] password for tipi: 
