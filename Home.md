@@ -17,7 +17,7 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 
 ![TIPI/32K](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI3XzE0MDEwNy5qcGcqMTFiNDZiMzIzZmQ3NDU4YTU2MzYwNTA5MmQ2ZWQzYTM)
 
-Getting Started:
+### Getting Started:
 
 [Raspberry PI hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware)
 
