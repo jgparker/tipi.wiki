@@ -10,15 +10,13 @@ To build a TIPI-32K assembly, you'll need:
 
 ![SMT](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_115801.jpg)
 
-### Design files
+### Design files and PCB Fab
 
 All PCB and CPLD design files are in the [Tipi github repository](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech).  The PCB design is in KiCad format. You can install KiCad (free) if you want to modify or just review the schematic and PCB layout.   
 
-### SMT Build
+All files required to do the PCB build and SMT assembly at the PCB Proto house (JLCPCB) are located at the [SMT](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech/gerbers/SMT%20files) directory on Github.  This includes the BOM, Placement file and Gerber files in proper format for direct uploading to the board house.  These can be used to do a very fast and economical PCB fab and SMT build at JLCPCB, or could be modified for builds at other proto PCB houses.   
 
 I strongly recommend ordering the boards with SMT parts already placed.  This cuts the assembly time down from a few hours to 20 minutes or so.  Soldering the remaining through hole parts is considerably easier than the fine pitch surface mount parts as well. 
-
-All files required to do the PCB build and SMT assembly at the PCB Proto house (JLCPCB) are located at the [SMT](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech/gerbers/SMT%20files) directory on Github.  This includes the BOM, Placement file and Gerber files in proper format for direct uploading to the board house.  These can be used to do a very fast and economical PCB fab and SMT build at JLCPCB, or could be modified for builds at other proto PCB houses.   
 
 ![Built](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_161558.jpg)  
 
@@ -28,6 +26,7 @@ I source the remaining non-SMT parts from DigiKey, and ebay.   You can find a co
 
 The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I will add a more detail explanation with lots of picture as time permits.
 
+### Edge Connector Lead Bending and Soldering
 There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so tat the the connector (not on the plate) is exactly centered on the PCB.
 
 ![Plate](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121635.jpg)
@@ -35,6 +34,10 @@ There is a trick to bending the leads on the card edge connector for soldering q
 Then bend the leads in the middle on to the PCB with a screw driver as shown below.  
 
 ![Bend](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121905.jpg)
+
+Bend leads on both side of the connector (Flip the connector, not the PCB), then solder the pins.  Make sure the first pin is perfectly centered on the pad and that the connector is up against the PCB I recommend soldering the four corners first, with the PCB still sitting on the plate.
+
+http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_122227.jpg
 
 Much more detail and pictures to follow.  
 
