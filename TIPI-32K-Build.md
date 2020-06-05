@@ -26,6 +26,17 @@ I source the remaining non-SMT parts from DigiKey, and ebay.   You can find a co
 
 The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I will add a more detail explanation with lots of picture as time permits.
 
+Recommended soldering Order:
+* Surface mount parts (Done by the proto board house hopefully)
+* Micro USB connector (optional, only for external TIPI power, harder to solder)
+* 44pin edge connector 
+* Bottom side R7 5V power SMT jumper (Assuming you will power TIPI/32K off console (Recommended))
+* Bottom side RAM socket (2 machined single row sockets)
+* Top Side EPROM socket (2 machined single row sockets)
+* 2 pin power tap
+* RPi, JTAG and CRUBASE headers (all at once)
+* LED, decide if this will stick though a Speech housing or not, as needs to be trimmed longer)
+
 ### Edge Connector Lead Bending and Soldering
 There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so tat the the connector (not on the plate) is exactly centered on the PCB.
 
