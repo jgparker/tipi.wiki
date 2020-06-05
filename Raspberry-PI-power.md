@@ -17,7 +17,7 @@ The Second option is to power the Pi externally using either a standard Raspberr
 
 I recommend a good raspberry Pi supply with an integrated power switch since the Pi has no power switch, and the Micro USB can wear out if cycled too many times.  To connect Pi power to the external power, plug a Micro USB power supply into the Pi's rear USB connector.  I recommend using a right angle adapter so the power cord is rear facing and can be accessed from the rear of the speech housing.  
 
-![Adapter](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200512_160428.jpg)
+![Adapter](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135226.jpg)
 
 ![External](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135932.jpg)
 
