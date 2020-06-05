@@ -14,8 +14,8 @@ I recommend using the [Samtec ESQ-105-23-T-D](https://www.digikey.com/product-de
 
 An optional header can be added to pins 2 and/or 4 to allow the Raspberry Pi to be powered from the TIPI/32K power tap or from an external 5V source.  
 
-![Jumper](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTEyXzE2MDQyOC5qcGcqZWFmZmQ1MWUxOWM4Y2E3MmNkOGUzNjk4ZDNhZDFiZmU)
+![Jumper](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200512_160428.jpg)
 
 Also, if you want to use the Pi to program the CPLD on the TIPI, you may want to add header pins to pin 7,9,11,13,15, which can then be jumpered over to the JTAG header on the TIPI.  Programming details can be found [here](https://github.com/jgparker/tipi/wiki/CPLD-Programming).
 
-![CPLD](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI1XzEwMjYyMS5qcGcqMTRjNjE3ZjYyNDZkNDkzNThmNmJiNWM2NDc3NWRkYjQ)
+![CPLD](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_130608.jpg)
