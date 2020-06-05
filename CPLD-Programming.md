@@ -49,7 +49,7 @@ Connect the TIPI JTAG connector to the Raspberry PI as follows:
 | 5 | TMS | 7 | Yellow |
 | 9 | TDI | 15 | Green |
 
-![Cpld](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTA2XzEzMDYwOS5qcGcqMGFlMGE3YTFlZWQ2YWQ5NmZlMDBmM2U1NWVmN2Y3Mjc)
+![Cpld](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_130608.jpg)
 
 ### Power
 
