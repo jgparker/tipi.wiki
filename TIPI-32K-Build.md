@@ -46,9 +46,9 @@ Then bend the leads in the middle on to the PCB with a screw driver as shown bel
 
 ![Bend](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121905.jpg)
 
-Bend leads on both side of the connector (Flip the connector, not the PCB), then solder the pins.  Make sure the first pin is perfectly centered on the pad and that the connector is up against the PCB I recommend soldering the four corners first, with the PCB still sitting on the plate.
+Bend leads on both side of the connector (Flip the connector, not the PCB), then solder the pins.  Make sure the first pin is perfectly centered on the pad and that the connector is up against the PCB.  I recommend soldering the four corner pins first on both sides, with the PCB still sitting on the spacer plate.  Then go back and solder the rest after you're happy with the pin centering and location of the connector.  
 
-http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_122227.jpg
+![Solder](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_122227.jpg)
 
 Much more detail and pictures to follow.  
 
