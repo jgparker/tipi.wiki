@@ -26,7 +26,8 @@ I source the remaining non-SMT parts from DigiKey, and ebay.   You can find a co
 
 The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I will add a more detail explanation with lots of picture as time permits.
 
-Recommended soldering Order:
+### Recommended Soldering Order:
+
 * Surface mount parts (Done by the proto board house hopefully)
 * Micro USB connector (optional, only for external TIPI power, harder to solder)
 * 44pin edge connector 
