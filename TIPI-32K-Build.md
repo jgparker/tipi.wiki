@@ -2,7 +2,7 @@
 
 To build a TIPI-32K assembly, you'll need:
  
-* A method to program the Xilinx CPLD (either [using a Raspberry pie](https://github.com/jgparker/tipi/wiki/CPLD-Programming) and 5 jumper wires or Xilinx CPLD programming cable)
+* A method to program the Xilinx CPLD (either [using your Raspberry Pi](https://github.com/jgparker/tipi/wiki/CPLD-Programming) and 5 jumper wires or Xilinx CPLD programming cable)
 * An EPROM programmer (TL866 is a good low cost choice)
 * A place to fab PCB boards and possibly do the SMT assembly (I use jlcpcb.com)
 * All the parts in parts in the [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls)
@@ -10,17 +10,23 @@ To build a TIPI-32K assembly, you'll need:
 
 ![SMT](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_115801.jpg)
 
+### Design files
+
 All PCB and CPLD design files are in the [Tipi github repository](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech).  The PCB design is in KiCad format. You can install KiCad (free) if you want to modify or just review the schematic and PCB layout.   
+
+### SMT Build
 
 I strongly recommend ordering the boards with SMT parts already placed.  This cuts the assembly time down from a few hours to 20 minutes or so.  Soldering the remaining through hole parts is considerably easier than the fine pitch surface mount parts as well. 
 
-All files required to do the PCB build and SMT assembly at the PCB Proto house (JLCPCB) are located at the [SMT](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech/gerbers/SMT%20files) directory on Github.  This includes the BOM, Placement file and Gerber files in proper format for direct uploading to the board house.  These can be used to do a very fast and economical PCB fab and SMT build at JLCPCB, or could be modified for builds at other proto PCB houses.  
+All files required to do the PCB build and SMT assembly at the PCB Proto house (JLCPCB) are located at the [SMT](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech/gerbers/SMT%20files) directory on Github.  This includes the BOM, Placement file and Gerber files in proper format for direct uploading to the board house.  These can be used to do a very fast and economical PCB fab and SMT build at JLCPCB, or could be modified for builds at other proto PCB houses.   
 
 ![Built](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_161558.jpg)  
 
+More details on how to do the SMT set-ups to follow 
+
 I source the remaining non-SMT parts from DigiKey, and ebay.   You can find a complete [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls) with links to the vendors in the TIPI/32k hardware repository.
 
-The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I can add a more detail explanation with lots of picture as time permits.
+The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I will add a more detail explanation with lots of picture as time permits.
 
 There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so tat the the connector (not on the plate) is exactly centered on the PCB.
 
