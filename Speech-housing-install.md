@@ -1,10 +1,10 @@
 ## How to install the TIPI-32K into a speech synthesizer housing
 
-It does take a little finagling to get the TIPI32K with the Raspberry Pi installed into the speech housing, especially if you've installed one or both of the right angle adapters for mouse and rear facing Raspberry Pi power.  
+It does take a little finagling to get the TIPI/32K with the Raspberry Pi installed into the speech housing, especially if you've installed one or both of the right angle adapters for mouse and rear facing Raspberry Pi power.  
 
 ![Housing](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_203120.jpg)
 
-Place the speech housing top upside down on your work surface, and bring the TIPI/32K assembly to the housing with the front of the PI lifted away from the TIPI boards, and slide towards the housing from the rear.
+Place the speech housing top upside down on your work surface, and bring the TIPI/32K assembly to the housing, and slide towards the housing from the rear.
 
 ![Approach](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202623.jpg)
 
@@ -12,15 +12,15 @@ You will need to lift the front of the PI away from the TIPI-32K board to give i
 
 ![Entry](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202704.jpg)
 
-Now Lift the front of the TIPIso it slots into the positions rib that locates the front of the board.  Make sure the TIPI, the adapter and the PI are not hung up on any internal features of the housing.  Do not force if you feel any resistance.  
+Now Lift the front of the TIPI/32K board so it slots into the positioning rib that locates the front of the board.  Make sure the TIPI, the adapter and the PI are not hung up on any internal features of the housing.  Do not force if you feel any resistance.  
 
 ![rib](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202739.jpg)
 
-Once the front of the board is on the front positioning rib, carefully lower the rear of the board on to the rear and side locator ribs.  
+Once the front of the board is on the front positioning rib, carefully lower the rear of the board on to the remaining rear and side locator ribs.  
 
 ![lower](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202802.jpg)
 
-Now make sure the 44 pin edge connector is centered in the side port.  
+Make sure the 44 pin edge connector is centered in the side port.  
 
 ![seated](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202810.jpg)
 
@@ -31,3 +31,5 @@ Place the bottom of the housing on the assembly and tighten the two joining scre
 Flip the unit over and verify the Raspberry Pi (and the mouse adapter if used) are clear of the speech door shelf.  
 
 ![Housing](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_203120.jpg) 
+
+That's it.  Now plug your TIPI/32K into your TI-99/4A console!
