@@ -3,6 +3,7 @@
 ### Help Pages:
 
 * [Raspberry-PI-hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware)
+* [Raspberry-PI-power](https://github.com/jgparker/tipi/wiki/Raspberry-PI-power)
 * [Speech-housing-install](https://github.com/jgparker/tipi/wiki/Speech-housing-install)
 * [Tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation)
 * [FAQ](https://github.com/jgparker/tipi/wiki/FAQ)
