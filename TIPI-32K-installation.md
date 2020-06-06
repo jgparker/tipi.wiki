@@ -17,6 +17,8 @@ The TIPI-32K ships (if built by J-Data) with the CRUBASE set to >1000 (no cru ju
 
 The TIPI/32K has the ability to disable the internal 32K RAM.  This is done to allow the use of external memory, such as a PEB 32K card, or a 1 MB SAMS sidecar.  Its disabled by selecting an CRUBASE of >1800 or higher.  This means the right most jumper is placed.  When in this mode, the external RAM will used in place of the internal RAM.
 
+![CRUBASE >1800](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200606_111505.jpg)
+
 ### Setup the micro-sd
 
 Download the SD Card Image for your Raspberry PI. The image works on both a Raspberry PI 3, and a PI Zero W.  The SD Card Image is on my download page or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
