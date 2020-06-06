@@ -2,8 +2,6 @@
 
 It does take a little finagling to get the TIPI/32K with the Raspberry Pi installed into the speech housing, especially if you've installed one or both of the right angle adapters for mouse and rear facing Raspberry Pi power.  
 
-![Housing](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_203120.jpg)
-
 Place the speech housing top upside down on your work surface, and bring the TIPI/32K assembly to the housing, and slide towards the housing from the rear.
 
 ![Approach](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202623.jpg)
@@ -40,5 +38,10 @@ If you're planning to power the Raspberry Pi externally, you'll need to use a ri
 
 I do not recommend powering the TIPI/32K externally since by default the TIPI/32K runs off console power and this works fine.  See [Raspberry-PI-power](https://github.com/jgparker/tipi/wiki/Raspberry-PI-power) for details.  
 
+### TIPI/32K LED install 
+
+If you choose to have your TIPI/32K LED visible from outside the speech housing, you will need to drill a hole through the housing and push the LED through the hole before the housing bottom is installed.  Use the picture below as a guide for where to drill the hole.  
+
+![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_140102.jpg)
 
 That's it.  Now plug your TIPI/32K into your TI-99/4A console!  For details on how to install and bring up your TIPI/32K, see the [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation) page.  
