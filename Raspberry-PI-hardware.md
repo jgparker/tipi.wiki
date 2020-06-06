@@ -1,8 +1,6 @@
 ### Raspberry PI hardware 
 
-The TIPI/32K design is intended for use with a Raspberry Pi ZeroW, mounted in a board to board configuration.  
-
-The only required modification is to install the appropriate board to board connector on pins 31 through 40 on the back side of the board.  
+The TIPI/32K design is intended for use with a Raspberry Pi ZeroW, mounted in a board to board configuration.  The only required modification is to install the appropriate board to board connector on pins 31 through 40 on the back side of the board.  
 
 ![Samtec](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200530_171514.jpg)
 
