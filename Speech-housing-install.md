@@ -40,7 +40,11 @@ I do not recommend powering the TIPI/32K externally since by default the TIPI/32
 
 ### TIPI/32K LED install 
 
-If you choose to have your TIPI/32K LED visible from outside the speech housing, you will need to drill a hole through the housing and push the LED through the hole before the housing bottom is installed.  Use the picture below as a guide for where to drill the hole.  
+If you want your TIPI/32K LED visible outside the housing, you'll need to drill a hole through the housing and push the LED through the hole before the housing bottom is installed.  
+
+![LED open](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200606_111431.jpg)
+
+Use the picture below as a guide for where to drill the hole.  
 
 ![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_140102.jpg)
 
