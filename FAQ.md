@@ -12,6 +12,7 @@ A: The TIPI/32K gets power from the console.  If you really want to power the TI
 A: The Raspberry Pi ZeroW can get power either from the TIPI/console or externally.  
 * To power the Pi off the Console/TIPI, run a jumper from the power tap on the TIPI to Pin 2 or 4 on the PI.*
 * To power the Pi external, connect power to the rear Micro USB connector on the PI.  
+
 See [Raspberry-PI-power for details. ](https://github.com/jgparker/tipi/wiki/Raspberry-PI-power)
 
 ### Q: How do I connect a wireless mouse to the TIPI-32Ki?
