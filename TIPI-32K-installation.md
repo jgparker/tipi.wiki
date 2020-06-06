@@ -39,9 +39,9 @@ Go to TI BASIC and run `CALL TIPI`
 
 The image contains a configuration tool, in the form of an EA5 program image.  'CALL TIPI' will load TIPI.TIPICFG and bring you to the TIPI set-up screen if everything is working.  
 
-Upon load, it will read the PI.STATUS file, and PI.CONFIG file, and present some interesting bits. Initially you won't have an IP address because you Wifi setting an not yet configured. The drive mappings will also be blank.
+Upon load, it will read the PI.STATUS file, and PI.CONFIG file, and present some interesting bits. Initially you won't have an IP address because your Wifi setting are not yet configured. The drive mappings will also be blank.
 
-Since you need to use WiFi for connectivity with the Raspberry Pi ZeroW, set the SSID, and PSK by pressing 'S' and entering the SSID value, and then press enter. Then press 'P', enter the pre-shared-key for your wifi ( this is usually your 'wifi-password' ) and press enter. Editing is limited, supports F3 to erase to end of line, along with F1, F2 and arrow keys. If you press enter, want to undo what you typed, you can press 'R' to reload, or just press 'P' or 'S' again and re-enter the value.
+To set-up WiFi on the Raspberry Pi ZeroW, set the SSID, and PSK by pressing 'S' and entering the SSID value, and then press enter. Then press 'P', enter the pre-shared-key for your wifi ( this is usually your 'wifi-password' ) and press enter. Editing is limited, supports F3 to erase to end of line, along with F1, F2 and arrow keys. If you press enter, want to undo what you typed, you can press 'R' to reload, or just press 'P' or 'S' again and re-enter the value.
 
 Once you have what you want on the screen, you can press 'W' and the configuration will be written. The Raspberry PI will reboot. Reading will block until the TIPI services are all back up and running. When it is done, you should see an IP address.
 
