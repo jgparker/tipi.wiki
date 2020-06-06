@@ -13,6 +13,8 @@ A: The Raspberry Pi ZeroW can get power either from the TIPI/console or external
 * To power the Pi off the Console/TIPI, run a jumper from the power tap on the TIPI to Pin 2 or 4 on the PI.*
 * To power the Pi external, connect power to the rear Micro USB connector on the PI.  
 
+*The disadvantage of running the Pi off console power is you MUST shut down the PI before powering off the console or you risk corupting the SD card image.  Also, you'll need to wait a minute for the Pi to boot after console power up to use use any TIPI functionality.  
+
 See [Raspberry-PI-power for details. ](https://github.com/jgparker/tipi/wiki/Raspberry-PI-power)
 
 ### Q: How do I connect a wireless mouse to the TIPI-32Ki?
