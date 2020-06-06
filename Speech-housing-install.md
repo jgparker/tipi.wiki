@@ -36,7 +36,7 @@ Flip the unit over and verify the Raspberry Pi (and the mouse adapter if used) a
 
 If you're planning to power the Raspberry Pi externally, you'll need to use a right angle Micro USB adapter to the Pi and add a hole to the rear of the speech housing.  The picture below shows an example access hole.  The upper left hole is for the Pi, and the lower right hole is for the TIPI/32K power.  
 
-![http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135822.jpg](Hole)
+![Hole](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135822.jpg)
 
 I do not recommend powering the TIPI/32K externally since by default the TIPI/32K runs off console power and this works fine.  See [Raspberry-PI-power](https://github.com/jgparker/tipi/wiki/Raspberry-PI-power) for details.  
 
