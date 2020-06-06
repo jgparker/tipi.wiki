@@ -1,6 +1,6 @@
 # Welcome to the TIPI/32K Wiki!
 
-This Wiki cover items specific to the TIPI/32K version of the TIPI.  For general help common to all versions of the TIPI, please see [Jedimatt42's TIPI wiki](https://github.com/jedimatt42/tipi/wiki).  This Wiki is a work in progress.  
+This Wiki cover items specific to the TIPI/32K version of the TIPI.  For general help common to all versions of the TIPI, please see [Jedimatt42's TIPI wiki](https://github.com/jedimatt42/tipi/wiki).    
 
 [https://github.com/jedimatt42/tipi/wiki](https://github.com/jedimatt42/tipi/wiki)
 
