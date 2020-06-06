@@ -31,12 +31,12 @@ The assembly should be somewhat self explanatory since reference designators are
 * Surface mount parts (Done by the proto board house hopefully)
 * Micro USB connector (optional, only for external TIPI power, harder to solder)
 * 44pin edge connector 
-* Bottom side R7 5V power SMT jumper (Assuming you will power TIPI/32K off console (Recommended))
 * Bottom side RAM socket (2 machined single row sockets)
 * Top Side EPROM socket (2 machined single row sockets)
 * 2 pin power tap
 * RPi, JTAG and CRUBASE headers (all at once)
 * LED, decide if this will stick though a Speech housing or not, as needs to be trimmed longer)
+* Bottom side R7 5V power SMT jumper (Assuming you will power TIPI/32K off console (Recommended))
 
 ### Edge Connector Lead Bending and Soldering
 There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so tat the the connector (not on the plate) is exactly centered on the PCB.
@@ -71,23 +71,19 @@ The top side EEPRM SIF Sockets
 
 ![EPROM](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211123.jpg)
 
-The 4 headers, .
-
-![Headers](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211257.jpg)
-
-I'd do the 2 pin power tap first, then add the 3 other headers at the same time.
+Solder the 2 pin power tap first. 
 
 ![Header Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211623.jpg)
 
-Install the LED with long enough lead to reach the speech housing outside edge.
+Then add the remaining 3 headers at the same time (so the board sits flat on headers.
 
-![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211654.jpg)
+![Headers](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211257.jpg)
 
-And solder in place.
+Install and solder the LED with long enough lead to reach the speech housing outside edge.
 
-![LED Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211718.jpg)
+![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211718.jpg)
 
-Add the +5V power jumper to connect console power to the TIPI/32K (Strongly recomended.)
+Add the +5V surface mount zero ohm power jumper to connect console power to the TIPI/32K (Strongly recommended.)
 
 ![Jumper](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211950.jpg)
 
@@ -95,4 +91,4 @@ This is what the completed bottom side should look like.
 
 ![Bottom](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211953.jpg)
 
-I'd clean with Alcohol or flux cleaner to eliminate flux residue.  
+Clean with Alcohol or flux cleaner to eliminate residue.  
