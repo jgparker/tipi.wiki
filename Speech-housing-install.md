@@ -32,4 +32,4 @@ Flip the unit over and verify the Raspberry Pi (and the mouse adapter if used) a
 
 ![Housing](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_203120.jpg) 
 
-That's it.  Now plug your TIPI/32K into your TI-99/4A console!
+That's it.  Now plug your TIPI/32K into your TI-99/4A console!  For details on how to bring up and initialize your TIPI/32K, see the [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation) page.  
