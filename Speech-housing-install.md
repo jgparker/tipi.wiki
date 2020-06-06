@@ -32,4 +32,13 @@ Flip the unit over and verify the Raspberry Pi (and the mouse adapter if used) a
 
 ![Housing](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_203120.jpg) 
 
-That's it.  Now plug your TIPI/32K into your TI-99/4A console!  For details on how to bring up and initialize your TIPI/32K, see the [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation) page.  
+### External Pi power
+
+If you're planning to power the Raspberry Pi externally, you'll need to use a right angle Micro USB adapter to the Pi and add a hole to the rear of the speech housing.  The picture below shows an example access hole.  The upper left hole is for the Pi, and the lower right hole is for the TIPI/32K power.  
+
+![http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135822.jpg](Hole)
+
+I do not recommend powering the TIPI/32K externally since by default the TIPI/32K runs off console power and this works fine.  See [Raspberry-PI-power](https://github.com/jgparker/tipi/wiki/Raspberry-PI-power) for details.  
+
+
+That's it.  Now plug your TIPI/32K into your TI-99/4A console!  For details on how to install and bring up your TIPI/32K, see the [tipi-32k-installation](https://github.com/jgparker/tipi/wiki/tipi-32k-installation) page.  
