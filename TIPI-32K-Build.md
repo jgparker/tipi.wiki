@@ -95,6 +95,8 @@ And the top side.
 
 Clean with Alcohol or flux cleaner to eliminate residue.
 
-Program the CPL using the [CPLD Programming instructions](https://github.com/jgparker/tipi/wiki/CPLD-Programming)
+Program the CPLD using the [CPLD Programming instructions](https://github.com/jgparker/tipi/wiki/CPLD-Programming).
 
-Install RAM and EPROM chips, making sure pin 1 notch alight with board markings.  Install CRUBASE jumper as needed for installation (I use none for CRUBASE of >1000).
+Install RAM and EPROM chips, making sure pin 1 notch alight with board markings.  
+
+Install CRUBASE jumper as needed for intended installation (I use none for CRUBASE of >1000).
