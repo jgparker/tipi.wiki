@@ -1,6 +1,8 @@
+You have two options to power the TIPI/32K's Raspberry Pi ZeroW.  Power the Pi off the console or power the Pi externally.  Both options have merits and drawbacks.  
+
 ### Raspberry Pi powered Internally 
 
-You have two choice on power the Raspberry Pi.  One is to power the Pi off the TIPI/32K, which is powered off the console.  This is a very slick option as the TIPI/32K will have no wires, and it will operate great this way.  The main issue is the PI **MUST** be properly shut down before power is removed or you risk corrupting the SD flash card.  As long as you can remember to shutdown the PI before turning off your console, this is a great option.
+The first option is to power the Pi off the TIPI/32K, which is powered off the console.  This is a very slick configuration as the TIPI/32K will have no wires, and it will operate great this way.  The main issue is the PI **MUST** be properly shut down before power is removed or you risk corrupting the SD flash card.  As long as you can remember to shutdown the PI before turning off your console, this is a great option.
 
 Options for shutting down the PI before console shut down include:
 * Run "CALL TIPI" from basic and then pres 'H' to halt the PI.
