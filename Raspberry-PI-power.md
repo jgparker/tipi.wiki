@@ -11,7 +11,7 @@ To connect Pi power to the internal TIPI/console power, plug a jumper wire from 
 
 ![Jumper](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200512_160428.jpg)
 
-### Pi powered Externally
+### Pi powered externally
 
 The second option is to power the Pi externally using either a standard Raspberry Pi power supply, or a cell phone wall wort.  This is a great option if you plan to leave you Pi powered all the time.  This not only elimates the need to shutdown the Pi before console power down, thus reduces the possibility of corruption issues with console power loss, but also allows access the the Pi's file system, even when the console is off.  This will allow you to add and delete files remotely, and even to share the TIPI disk files with your Classic 99 emulator in real time with the console powered off.  
 
@@ -24,4 +24,6 @@ You can use a right angle adapter so the power cord is facing rearward and can b
 ![Adapter](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135226.jpg)
 
 You’ll need to trim the corner a little due to interference with an internal rib, but its very workable.   You will still need to shut down the Pi before removing external power.
+
+For details on how to install your TIPI/32K in the speech synthesizer housing, see the [Speech-housing-install](https://github.com/jgparker/tipi/wiki/Speech-housing-install) page.
 
