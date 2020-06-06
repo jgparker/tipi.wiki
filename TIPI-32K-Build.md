@@ -55,15 +55,13 @@ Make sure the first pin is perfectly centered on the pad and that the connector 
 
 ![Solder](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_122227.jpg)
 
-### Assembly Detail
+### Through Hole Solder Assembly Detail
 
-Much more detail and pictures to follow.  
-
-First solder the 44 pin Edge connector, followed by by the Micro USB (Optional) 
+Solder the the Micro USB power connector (Optional), followed by the 44 pin Edge connector.
 
 ![RAM Socket](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210614.jpg)
 
-The bottom RAM SIF sockets
+The two bottom RAM SIF sockets
 
 ![RAM Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210755.jpg)
 
