@@ -21,7 +21,7 @@ The TIPI/32K has the ability to disable the internal 32K RAM.  This is done to a
 
 ### Setup the micro-sd
 
-Download the SD Card Image for your Raspberry PI. The image works on both a Raspberry PI 3, and a PI Zero W.  The SD Card Image is on my download page or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
+Download the SD Card Image for your Raspberry PI. The image works on both a Raspberry PI 3, and a PI Zero W.  The SD Card Image is on [my download page](https://github.com/jgparker/tipi/wiki/Downloads) or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
 
 ### Power up the PI
 
