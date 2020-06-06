@@ -69,13 +69,9 @@ The top side EEPRM SIP Sockets
 
 ![EPROM](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211123.jpg)
 
-Solder the 2 pin power tap first. 
+Solder the 2 pin power tap first, Then add the remaining 3 headers at the same time.  This is so the board sits flat on headers as you are soldering them.
 
 ![Header Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211623.jpg)
-
-Then add the remaining 3 headers at the same time (so the board sits flat on headers.
-
-![Headers](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211257.jpg)
 
 Install and solder the LED with long enough lead to reach the speech housing outside edge.
 
