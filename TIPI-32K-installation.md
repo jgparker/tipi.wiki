@@ -19,17 +19,13 @@ The TIPI/32K has the ability to disable the internal 32K RAM.  This is done to a
 
 ### Setup the micro-sd
 
-Download the SD Card Image for your Raspberry PI. The image works on both a Raspberry PI 3, and a PI Zero W. 
-
-The SD Card Image is on my download page or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.
-
-Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
+Download the SD Card Image for your Raspberry PI. The image works on both a Raspberry PI 3, and a PI Zero W.  The SD Card Image is on my download page or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
 
 ### Power up the PI
 
-If Powered externally, attach the power cable to the PI. Otherwise just power the console on.  The Pi will boot, which takes about a minute. 
+If powered externally, attach the power cable to the PI. Otherwise just power the console on.  The Pi will boot, which takes about a minute. 
 
-**Note: Do NOT remove power from the PI without shutting down the PI first.  This is especially important if the pi is powered by the console. (covered later)
+**Note: Do NOT remove power from the PI without shutting down the PI first.  This is especially important if the pi is powered by the console. (Covered in Pi power wiki.)
 
 You do not need a monitor or keyboard attached to the PI, but it can be helpful.  SSH'ing into the Pi can serve the same purpose, but will not be possible until after the Wifi is setup on the Pi.
 
@@ -39,15 +35,13 @@ Turn on your 4A. You should see a traditional title screen.
 
 ### Setup WiFi with TIPICFG
 
-The image contains a configuration tool, in the form of an EA5 program image:
+Go to TI BASIC and run `CALL TIPI`
 
-Load TIPI.TIPICFG by going to TI BASIC and entering:
+The image contains a configuration tool, in the form of an EA5 program image.  'CALL TIPI' will load TIPI.TIPICFG and bring you to the TIPI set-up screen if everything is working.  
 
-`CALL TIPI`
+Upon load, it will read the PI.STATUS file, and PI.CONFIG file, and present some interesting bits. Initially you won't have an IP address because you Wifi setting an not yet configured. The drive mappings will also be blank.
 
-Upon load, it will read the PI.STATUS file, and PI.CONFIG file, and present some interesting bits. Initially you won't have an IP address unless you used ethernet. The drive mappings will be blank, as well as the wifi settings.
-
-If you are to use WiFi, set the SSID, and PSK by pressing 'S' and entering the SSID value, and then press enter. Then press 'P', enter the pre-shared-key for your wifi ( this is usually your 'wifi-password' ) and press enter. Editing is limited, supports F3 to erase to end of line, along with F1, F2 and arrow keys. If you press enter, want to undo what you typed, you can press 'R' to reload, or just press 'P' or 'S' again and re-enter the value.
+Since you need to use WiFi for connectivity with the Raspberry Pi ZeroW, set the SSID, and PSK by pressing 'S' and entering the SSID value, and then press enter. Then press 'P', enter the pre-shared-key for your wifi ( this is usually your 'wifi-password' ) and press enter. Editing is limited, supports F3 to erase to end of line, along with F1, F2 and arrow keys. If you press enter, want to undo what you typed, you can press 'R' to reload, or just press 'P' or 'S' again and re-enter the value.
 
 Once you have what you want on the screen, you can press 'W' and the configuration will be written. The Raspberry PI will reboot. Reading will block until the TIPI services are all back up and running. When it is done, you should see an IP address.
 
