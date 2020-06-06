@@ -13,7 +13,8 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 * Make a smaller, simpler package for the TIPI, matching the original factory TI-99/4 look and feel.  
 * Reduce cost by integrating the TIPI and 32K cards, using the Pi ZeroW, and designing for low cost production and simple assembly.
 * Getting more TIPIs in the hands of us casual TI-99/4A users. 
-* Finally finding a use for that door on the speech synthesizer housing, and have some fun with a TIPI PCB design. 
+* Finally finding a use for that door on the speech synthesizer housing.
+* Have some fun with a TIPI PCB design. 
 
 ![TIPI/32K](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_140107.jpg)
 
