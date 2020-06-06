@@ -36,7 +36,7 @@ The assembly should be somewhat self explanatory since reference designators are
 * 2 pin power tap
 * RPi, JTAG and CRUBASE headers (all at once)
 * LED, decide if this will stick though a Speech housing or not, as needs to be trimmed longer)
-* Bottom side R7 5V power SMT jumper (Assuming you will power TIPI/32K off console (Recommended))
+* Bottom side R7 5V power SMT jumper (to power TIPI/32K off console)
 
 ### Edge Connector Lead Bending and Soldering
 There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so tat the the connector (not on the plate) is exactly centered on the PCB.
@@ -61,11 +61,11 @@ Solder the the Micro USB power connector (Optional), followed by the 44 pin Edge
 
 ![RAM Socket](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210614.jpg)
 
-The two bottom RAM SIF sockets
+The two bottom RAM SIP sockets
 
 ![RAM Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210755.jpg)
 
-The top side EEPRM SIF Sockets
+The top side EEPRM SIP Sockets
 
 ![EPROM](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211123.jpg)
 
@@ -81,7 +81,7 @@ Install and solder the LED with long enough lead to reach the speech housing out
 
 ![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211718.jpg)
 
-Add the +5V surface mount zero ohm power jumper to connect console power to the TIPI/32K (Strongly recommended.)
+Add the +5V surface mount zero ohm power jumper to connect console power to the TIPI/32K.
 
 ![Jumper](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211950.jpg)
 
@@ -97,6 +97,4 @@ Clean with Alcohol or flux cleaner to eliminate residue.
 
 Program the CPL using the [CPLD Programming instructions](https://github.com/jgparker/tipi/wiki/CPLD-Programming)
 
-Install RAM and EPROM chips, making sure pin 1 notch alight with board markings.  Install CRUBASE jumper as needed for installation (I use none for CRUBASE of >1000)
-
-
+Install RAM and EPROM chips, making sure pin 1 notch alight with board markings.  Install CRUBASE jumper as needed for installation (I use none for CRUBASE of >1000).
