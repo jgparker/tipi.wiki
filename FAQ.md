@@ -11,20 +11,8 @@ A: The TIPI/32K gets power from the console.  If you really want to power the TI
 ### Q: How do I connect power to the Raspberry Pi?
 A: The Raspberry Pi ZeroW can get power either from the TIPI/console or externally.  
 * To power the Pi off the Console/TIPI, run a jumper from the power tap on the TIPI to Pin 2 or 4 on the PI.*
-* To power the Pi external, connect power to the rear Micro USB connector on the PI.  I recommend [this adapter]( https://www.amazon.com/gp/product/B01C6031MA).
-
-*The disadvantage of running the Pi off console power is you MUST shut down the PI before powering off the console or you risk corupting the SD card image.  Also, you'll need to wait a minute for the Pi to boot after console power up to use use any TIPI functionality.  
-
-Options for shutting down the PI include before console shut down:
-* Run "CALL TIPI" from basic and then pres 'H' to halt the PI.
-* From the TIPI's web interface "http://tipi:9900/", go to the the 'My TIPI' and 'Shutdown RPi' option in the menu.
-* From the Pi's Linux console (SSH or monitor and keyboard) login as 'tipi' (password ‘tipi’) and execute 'sudo shutdown now'
-
-If you want to run power to the Pi external in the speech synthesizer housing, try using this [right angle adapter]( https://www.amazon.com/gp/product/B01C6031MA), and cut a hole in the back of the case.  You’ll need to trim the corner a little due to interference with an internal rib, but its very workable. 
-
-![Power](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI3XzEzNTIyNi5qcGcqZmY2MWRkZjcyYTMzMmNhMmY4NDk2N2NhN2M0YTc5ZTI)
-
-![Rear](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI3XzEzNTcyMC5qcGcqYWIxYTRkZGU3YzJjMTMyMzg3OWU3YzZkOTQwZTgxZjg)
+* To power the Pi external, connect power to the rear Micro USB connector on the PI.  
+See [Raspberry-PI-power for details. ](https://github.com/jgparker/tipi/wiki/Raspberry-PI-power)
 
 ### Q: How do I connect a wireless mouse to the TIPI-32Ki?
 A: Connect the mouse dongle to the front Micro USB connector on the PI.  This requires a right angle adapter and an Micro USB to OTG USB adapters.  I recommend this [right angle adapter]( https://www.amazon.com/gp/product/B01C6031MA), and this [OTG adapter](https://www.amazon.com/gp/product/B015GZOHKW).  
