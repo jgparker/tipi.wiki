@@ -8,7 +8,7 @@ To build a TIPI-32K assembly, you'll need:
 * All the parts in parts in the [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls)
 * A decent soldering iron (how good depends if if you want solder the surface mount parts yourself or not)
 
-![SMT](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_115801.jpg)
+![Built](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_161558.jpg)  
 
 ### Design files and PCB Fab
 
@@ -18,7 +18,7 @@ All files required to do the PCB build and SMT assembly at the PCB Proto house (
 
 I strongly recommend ordering the boards with SMT parts already placed.  This cuts the assembly time down from a few hours to 20 minutes or so.  Soldering the remaining through hole parts is considerably easier than the fine pitch surface mount parts as well. 
 
-![Built](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_161558.jpg)  
+![SMT](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_115801.jpg)
 
 More details on how to do the SMT set-ups to follow 
 
@@ -47,9 +47,52 @@ Then bend the leads in the middle on to the PCB with a screw driver as shown bel
 
 ![Bend](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121905.jpg)
 
-Bend leads on both side of the connector (Flip the connector, not the PCB), then solder the pins.  Make sure the first pin is perfectly centered on the pad and that the connector is up against the PCB.  I recommend soldering the four corner pins first on both sides, with the PCB still sitting on the spacer plate.  Then go back and solder the rest after you're happy with the pin centering and location of the connector.  
+Bend leads on both side of the connector (Flip the connector, not the PCB), then solder the pins.  
+
+![Connector](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210053.jpg)
+
+Make sure the first pin is perfectly centered on the pad and that the connector is up against the PCB.  I recommend soldering the four corner pins first on both sides, with the PCB still sitting on the spacer plate.  Then go back and solder the rest after you're happy with the pin centering and location of the connector.  
 
 ![Solder](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_122227.jpg)
 
+### Assembly Detail
+
 Much more detail and pictures to follow.  
 
+First solder the 44 pin Edge connector, followed by by the Micro USB (Optional) 
+
+![RAM Socket](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210614.jpg)
+
+The bottom RAM SIF sockets
+
+![RAM Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210755.jpg)
+
+The top side EEPRM SIF Sockets
+
+![EPROM](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211123.jpg)
+
+The 4 headers, .
+
+![Headers](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211257.jpg)
+
+I'd do the 2 pin power tap first, then add the 3 other headers at the same time.
+
+![Header Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211623.jpg)
+
+Install the LED with long enough lead to reach the speech housing outside edge.
+
+![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211654.jpg)
+
+And solder in place.
+
+![LED Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211718.jpg)
+
+Add the +5V power jumper to connect console power to the TIPI/32K (Strongly recomended.)
+
+![Jumper](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211950.jpg)
+
+This is what the completed bottom side should look like.
+
+![Bottom](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211953.jpg)
+
+I'd clean with Alcohol or flux cleaner to eliminate flux residue.  
