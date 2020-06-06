@@ -19,15 +19,9 @@ Its best to use a good raspberry Pi supply with an integrated power switch since
 
 ![External](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135932.jpg)
 
-You can use a right angle adapter so the power cord is facing rearward and can be accessed from the rear of the speech housing (Access hole will need to be added.  One that will work is this [this adapter]( https://www.amazon.com/gp/product/B01C6031MA).  You’ll need to trim the corner a little due to interference with an internal rib, but its very workable. 
+You can use a right angle adapter so the power cord is facing rearward and can be accessed from the rear of the speech housing (Access hole will need to be added to the housing).  One that will work is this [this adapter]( https://www.amazon.com/gp/product/B01C6031MA).  
 
 ![Adapter](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135226.jpg)
 
-You will still need to shut down the Pi before removing external power.
-
-
-
-![Power](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI3XzEzNTIyNi5qcGcqZmY2MWRkZjcyYTMzMmNhMmY4NDk2N2NhN2M0YTc5ZTI)
-
-![Rear](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTI3XzEzNTcyMC5qcGcqYWIxYTRkZGU3YzJjMTMyMzg3OWU3YzZkOTQwZTgxZjg)
+You’ll need to trim the corner a little due to interference with an internal rib, but its very workable.   You will still need to shut down the Pi before removing external power.
 
