@@ -7,8 +7,9 @@
 * Suitable power supply for Raspberry Pi (Optional, any Mico USB 5v supply should work).    
 * A good used Speech Synthesizer or 3D printed housing (Optional)
 
-A suitable board to board connector is included with the TIPI/32K baord for the Pi to  TIPI connection.
-A 2x2 header is also include, which can be used to input power from the TIPI to the Pi for the wireless option.
+Once assembled, install the TIPI/32K into the side-port of the TI-99/4A.
+
+![Installed](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_140107.jpg) 
 
 ### Determine CRUBASE
 
@@ -24,15 +25,9 @@ The SD Card Image is on my download page or in Jedimatt42's [Downloads](https://
 
 Flash the SD Card Image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
 
-### Connect to the PI
-
-See the [Raspberry-PI-Hardware](https://github.com/jgparker/tipi/wiki/Raspberry-PI-hardware) page for details on the board to board connector installation and how to connect the TIPI/32K and Raspberry PI.
-
-Plug the Pi ZeroW into the TIPI/32K board with the SD card facing the front of the box.  If you’re powering the PI off the TIPI, connect the jumper from the TIPI/32K power tap to Pin 2 or 4 of the Pi.  If the pi will be powered externally, Jumper should not be placed and a suitable Micro USB power supply should be used.  I recommenced a Raspberry Pi power supplies with an in-line power switch to ease power cycling when needed.  
-
 ### Power up the PI
 
-If used, attach the power cable to the PI. It will boot. PI's don't have power switches. Connect the TIPI-32K to the console and power it on. Let the PI finish booting, only takes a minute.
+If Powered externally, attach the power cable to the PI. Otherwise just power the console on.  The Pi will boot, which takes about a minute. 
 
 **Note: Do NOT remove power from the PI without shutting down the PI first.  This is especially important if the pi is powered by the console. (covered later)
 
