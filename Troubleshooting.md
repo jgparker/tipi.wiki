@@ -1,7 +1,8 @@
 ## Troubleshooting TIPI Hardware
-### Prerequisites
 
 Unchanged from Jedimatt42's version, but TIPI/32K specific debugging to be added...
+
+### Prerequisites
 
 First: 99% of TIPI software including the config tool requires working 32K memory. Verify your memory is glitch free with my memory test: 32k memory test
 Testing the TIPI
