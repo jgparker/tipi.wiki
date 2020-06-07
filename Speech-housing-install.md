@@ -2,19 +2,19 @@
 
 It does take a little finagling to get the TIPI/32K with the Raspberry Pi installed into the speech housing, especially if you've installed one or both of the right angle adapters for mouse and rear facing Raspberry Pi power.  
 
-Place the speech housing top upside down on your work surface, and bring the TIPI/32K assembly into the housing from the the rear of the housing.
+Place the speech housing top upside down on your work surface, and bring the TIPI/32K assembly into the housing from the rear of the housing.
 
 ![Approach](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202623.jpg)
 
-You'll need to push the front of the PI away from the TIPI-32K board to give it a little more clearance from the housing shelf as you slide the board assembly forward into the housing.  Make sure the Raspberry PI and the mouse adapter are clear of the housing's shelf as you slide the TIPI into the housing.
+You'll need to push the front of the Pi away from the TIPI-32K board to give it a little more clearance from the housing shelf as you slide the board assembly forward into the housing.  Make sure the Raspberry Pi and the mouse adapter are clear of the housing's shelf as you slide the TIPI into the housing.
 
 ![Entry](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202704.jpg)
 
-Now Lift the front of the TIPI/32K board so it slots into the positioning rib that locates the front of the housing.  Make sure the TIPI, the adapter and the PI are not hung up on any internal features of the housing.  Do not force if you feel any resistance.  
+Now lift the front of the TIPI/32K board so it slots into the positioning rib that locates the front of the housing.  Make sure the TIPI, the adapter and the Pi are not hung up on any internal features of the housing.  Do not force it if you feel any resistance.  
 
 ![rib](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202739.jpg)
 
-Once the front of the board is on the front positioning rib, carefully lower the rear of the board on to the remaining rear and side locator ribs.  
+Once the front of the board is on the front positioning rib, carefully lower the rear of the board onto the remaining rear and side locator ribs.  
 
 ![lower](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200603_202802.jpg)
 
@@ -36,7 +36,7 @@ If you're planning to power the Raspberry Pi externally, you'll need to use a ri
 
 ![Hole](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_135822.jpg)
 
-The lower right hold is for TIPI/32K power, but this is not needed for the default configuration where the TIPI/32K is powered by the console and is not recommended as it works just fine running off console power.    
+The lower right hole is for TIPI/32K power, but this is not needed for the default configuration where the TIPI/32K is powered by the console and is not recommended as it works just fine running off console power.    
 
 ### TIPI/32K LED install 
 
