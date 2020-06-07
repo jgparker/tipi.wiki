@@ -38,7 +38,7 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 
 [Buy assembled Boards at ArcadeShopper](https://www.arcadeshopper.com/wp/?page_id=11#!/Combo-32k-TIPI-pcb-PREORDER/p/202179717/category=51383217)
 
-You can provide your own Raspberry PI Zero W, micro-sd card, housing (optional),
-and Raspberry PI power supply (optional) or source them all from [ArcadeShopper](https://www.arcadeshopper.com).
+You can provide your own Raspberry Pi Zero W, micro sd card, housing (optional),
+and Raspberry Pi power supply (optional) or source them all from [ArcadeShopper](https://www.arcadeshopper.com).
 
 Interested in building your own TIPI/32K?  See [TIPI-32K-Build](https://github.com/jgparker/tipi/wiki/TIPI-32K-Build)
