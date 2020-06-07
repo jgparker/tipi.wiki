@@ -4,7 +4,7 @@ The TIPI/32K design is intended for use with a Raspberry Pi ZeroW, mounted in a 
 
 ![Samtec](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200530_171514.jpg)
 
-I recommend using the [Samtec ESQ-105-23-T-D](https://www.digikey.com/product-detail/en/samtec-inc/ESQ-105-23-T-D/SAM12520-ND/6692284)  as it is just the right height to make the Pi's SD card accessible from the speech synthesizer door.  This connector come with the TIPI/32K board.
+I recommend using the [Samtec ESQ-105-23-T-D](https://www.digikey.com/product-detail/en/samtec-inc/ESQ-105-23-T-D/SAM12520-ND/6692284)  as it is just the right height to make the Pi's SD card accessible from the speech synthesizer door.  This connector comes with the TIPI/32K board.
 
 ![Door](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200530_171537.jpg)
 
@@ -18,7 +18,7 @@ Also, if you want to use the Pi to program the CPLD on the TIPI, you may want to
 
 ### Installing the Raspberry Pi on the TIPI/32K
 
-Simply plug the Pi ZeroW onto the TIPI/32K board with the SD card facing the front of the box.  Make sure the pins are aligned as the 10 pin connector can be shifted one row forward or backwards on the header.  If you’re powering the PI off the TIPI, connect the jumper from the TIPI/32K power tap to Pin 2 or 4 of the Pi.  If the pi will be powered externally, Jumper should not be placed and a suitable Micro USB power supply should be used.  
+Simply plug the Pi ZeroW onto the TIPI/32K board with the SD card facing the front of the box.  Make sure the pins are aligned as the 10 pin connector can be shifted one row forward or backwards on the header.  If you’re powering the PI off the TIPI, connect the jumper from the TIPI/32K power tap to Pin 2 or 4 of the Pi.  If the Pi will be powered externally, the jumper should not be placed and a suitable Micro USB power supply should be used.  
 
 ![Pi](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_161622.jpg)
 
