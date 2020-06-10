@@ -13,7 +13,7 @@ Once assembled, install the TIPI/32K into the side-port of the TI-99/4A.
 
 ### Determine CRUBASE
 
-The TIPI-32K ships (if built by J-Data) with the CRUBASE set to >1000 (no cru jumper set).  This should work fine for most applications.  For a common card CRU chart go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase)
+The TIPI-32K ships (if built by J-Data) with the CRUBASE set to >1000 (no CRU jumper set).  This should work fine for most applications.  For a common card CRU chart go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase)
 
 The TIPI/32K has the ability to disable the internal 32K RAM.  This is done to allow the use of external memory, such as a PEB 32K card, or a 1 MB SAMS sidecar.  Its disabled by selecting an CRUBASE of >1800 or higher.  This means the right most jumper is placed.  When in this mode, the external RAM will used in place of the internal RAM.
 
@@ -21,15 +21,15 @@ The TIPI/32K has the ability to disable the internal 32K RAM.  This is done to a
 
 ### Setup the micro-sd
 
-Download the SD card image for your Raspberry Pi. The image works on both a Raspberry Pi 3, and a Pi Zero W.  The SD card image is on [my download page](https://github.com/jgparker/tipi/wiki/Downloads) or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD card image to a 2GB or greater micro-sd card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
+Download the SD card image for your Raspberry Pi. The image works on both a Raspberry Pi 3, and a Pi Zero W.  The SD card image is on [my download page](https://github.com/jgparker/tipi/wiki/Downloads) or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD card image to a 2GB or greater Micro-SD card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
 
 ### Power up the Pi
 
 If powered externally, attach the power cable to the Pi. Otherwise just power the console on.  The Pi will boot, which takes about a minute. 
 
-**Note: Do NOT remove power from the Pi without shutting down the PI first.  This is especially important if the Pi is powered by the console. (Covered in Pi power wiki.)
+**Note: Do NOT remove power from the Pi without shutting down the Pi first.  This is especially important if the Pi is powered by the console. (Covered in Pi power wiki.)
 
-You do not need a monitor or keyboard attached to the Pi, but it can be helpful.  SSH'ing into the Pi can serve the same purpose, but will not be possible until after the Wifi is setup on the Pi.
+You do not need a monitor or keyboard attached to the Pi, but it can be helpful.  SSH-ing into the Pi can serve the same purpose, but will not be possible until after the Wifi is setup on the Pi.
 
 ### First Use
 
@@ -55,9 +55,9 @@ Manual WiFi Setup
 If you have special configuration requirements, the Raspberry Pi SD-card image supports a headless bootstrap model. You create a wpa_supplicant.conf file in the boot with the necessary WiFi configuration details. Follow the guidance provided at raspberrypi.org headless.md.
 Grow your SD-card partition
 
-** Old SD-card images (before Novvember 2019) were 2GB images and must be installed to 4GB or larger SD-cards. The root filesystem must be expanded to fill the remaining space. Below is the procedure to do this. New images are 4GB already, and do not have to be expanded, although you are limited to 4GB if you do not.**
+** Old SD-card images (before Novvember 2019) were 2GB images and must be installed to 4GB or larger SD-cards. The root file system must be expanded to fill the remaining space. Below is the procedure to do this. New images are 4GB already, and do not have to be expanded, although you are limited to 4GB if you do not.**
 
-You can ssh into the Raspberry PI, and use raspi-config to extend the partion to enable all of your space.
+You can SSH into the Raspberry Pi, and use raspi-config to extend the partion to enable all of your space.
 
 Login to the Raspberry Pi from your TI by going into TI BASIC and entering:
 
