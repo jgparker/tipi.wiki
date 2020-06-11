@@ -1,14 +1,14 @@
 ## Programming the TIPI-32K CPLD with the Raspberry PI
 
-It's relatively easy to program the CPLD on the TIPI using the Raspberry PI, either for a newly build board or to load updates when needed.   All you need is 5 female to female jumper wires and access to the Pi's Linux prompt.  This can be done from the TI-99/4a console using telnet, but I really recommend SSH'ing into the Pi using PuTTY for Windows or the equivalent, so you can cut and past the commands below into the terminal window.  
+It's relatively easy to program the CPLD on the TIPI using the Raspberry Pi, either for a newly built board or to load updates when needed.   All you need is 5 female to female jumper wires and access to the Pi's Linux prompt.  This can be done from the TI-99/4a console using telnet, but I really recommend SSH-ing into the Pi using PuTTY for Windows or the equivalent, so you can cut and paste the commands below into the terminal window.  
 
 ### Installing xc3sprog
 
-xc3sprog is the software package for programing the .jed file from the Raspberry PI GPIO pins.
+xc3sprog is the software package for programing the .jed file from the Raspberry Pi GPIO pins.
 
 [xc3sprog](https://github.com/matrix-io/xc3sprog)
 
-To install on your Raspberry PI, first log in to the Pi as user 'tipi' (default password is 'tipi')
+To install on your Raspberry Pi, first log in to the Pi as user 'tipi' (default password is 'tipi')
 
 ### Add repo and key
 
@@ -39,7 +39,7 @@ The Raspberry Pi IO port has the following pinout:
 1 3 5 7  9 11 13 15 17 19 ...
 ```
 
-Connect the TIPI JTAG connector to the Raspberry PI as follows:
+Connect the TIPI JTAG connector to the Raspberry Pi as follows:
 
 | JTAG pin | purpose | RPi GPIO | Color in Pic |
 | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Connect the TIPI JTAG connector to the Raspberry PI as follows:
 
 ### Power
 
-Plug your Raspberry Pi into the TIPI/32K board and power both the PI and the TIPI on, using the micro USB power inputs. Let your Pi boot, and become idle.  Log into the pi, either with a keyboard and monitor or by SSH’ing into the Pi’s IP address.
+Plug your Raspberry Pi into the TIPI/32K board and power both the Pi and the TIPI on, using the Micro USB power inputs. Let your Pi boot, and become idle.  Log into the Pi, either with a keyboard and monitor or by SSH-ing into the Pi’s IP address.
 
 ### CPLD JEDEC file
 
