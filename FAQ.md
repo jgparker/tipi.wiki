@@ -3,13 +3,13 @@
 See [Jedimatt42's FAQ](https://github.com/jedimatt42/tipi/wiki/FAQ) for questions generic to all TIPI versions.  
 
 ### Q: What PI models should I use?
-A: Raspberry Pi Zero W is the only supported model for TIPI-32K.  Other Pi models may work but not what it was designed for.  You should still be able to buy the Raspberry Pi ZeroW for the cost controlled price of $10.00 from a few vendors (Sparkfun, CanaKit, Adafruit, Pishop.us)
+A: Raspberry Pi Zero W is the only supported model for TIPI-32K.  Other Pi models may work but not what it was designed for.  You should still be able to buy the Raspberry Pi Zero W for the cost controlled price of $10.00 from a few vendors (Sparkfun, CanaKit, Adafruit, Pishop.us)
 
 ### Q: How do I connect power to the TIPI?
 A: The TIPI/32K gets power from the console.  If you really want to power the TIPI-32K externally, you can remove jumper R7 from the bottom of the board and run power into the Micro USB on the back of the TIPI-32K.  I don't know of a reason to do this.  
 
 ### Q: How do I connect power to the Raspberry Pi?
-A: The Raspberry Pi ZeroW can get power either from the TIPI/console or externally.  
+A: The Raspberry Pi Zero W can get power either from the TIPI/console or externally.  
 * To power the Pi off the Console/TIPI, run a jumper from the power tap on the TIPI to Pin 2 or 4 on the Pi.*
 * To power the Pi externally, connect power to the rear Micro USB connector on the Pi.  
 
