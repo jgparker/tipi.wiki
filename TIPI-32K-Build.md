@@ -93,6 +93,6 @@ Clean with Alcohol or flux cleaner to eliminate residue.
 
 Program the CPLD using the [CPLD Programming instructions](https://github.com/jgparker/tipi/wiki/CPLD-Programming).
 
-Install RAM and EPROM chips, making sure pin 1 notch alight with board markings.  
+Install RAM and EPROM (Programmed with Jedimatt42's ROM image) chips, making sure pin 1 notch alight with board markings.  
 
 Install CRUBASE jumper as needed for intended installation (I use none for CRUBASE of >1000).
