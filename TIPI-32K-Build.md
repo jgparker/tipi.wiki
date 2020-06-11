@@ -6,7 +6,7 @@ To build a TIPI-32K assembly, you'll need:
 * An EPROM programmer (TL866 is a good low cost choice)
 * A place to fab PCB boards and possibly do the SMT assembly (I use jlcpcb.com)
 * All the parts in the [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls)
-* A decent soldering iron (how good depends if if you want solder the surface mount parts yourself or not)
+* A decent soldering iron (how good depends if you want to solder the surface mount parts yourself or not)
 
 ![Built](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_161558.jpg)  
 
@@ -24,22 +24,22 @@ More details on how to do the SMT set-ups to follow
 
 I source the remaining non-SMT parts from DigiKey, and ebay.   You can find a complete [BOM](https://github.com/jedimatt42/tipi/raw/master/hardware/tipi-speech/gerbers/SMT%20files/TIPI-32K-SS-BOM-V1.xls) with links to the vendors in the TIPI/32k hardware repository.
 
-The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I will add a more detail explanation with lots of picture as time permits.
+The assembly should be somewhat self explanatory since reference designators are given in the BOM and labeled on the PCB, but I will add a more detailed explanation with lots of pictures as time permits.
 
 ### Recommended Soldering Order:
 
 * Surface mount parts (Done by the proto board house hopefully)
 * Micro USB connector (optional, only for external TIPI power, harder to solder)
-* 44pin edge connector 
+* 44 pin edge connector 
 * Bottom side RAM socket (2 machined single row sockets)
 * Top Side EPROM socket (2 machined single row sockets)
 * 2 pin power tap
 * RPi, JTAG and CRUBASE headers (all at once)
-* LED, decide if this will stick though a Speech housing or not, as needs to be trimmed longer)
+* LED, decide if this will stick though a speech housing or not, as needs to be trimmed longer)
 * Bottom side R7 5V power SMT jumper (to power TIPI/32K off console)
 
 ### Edge Connector Lead Bending and Soldering
-There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so the the 44-pin edge connector is exactly centered on the side of the TIPI/32K PCB.
+There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so the the 44 pin edge connector is exactly centered on the side of the TIPI/32K PCB.
 
 ![Plate](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121635.jpg)
 
@@ -57,7 +57,7 @@ Make sure the first pin is perfectly centered on the pad and that the connector 
 
 ### Through Hole Solder Assembly Detail
 
-Solder the the Micro USB power connector (Optional), followed by the 44 pin Edge connector.
+Solder the the Micro USB power connector (Optional), followed by the 44 pin edge connector.
 
 ![RAM Socket](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210614.jpg)
 
@@ -89,10 +89,10 @@ And the top side.
 
 ![Top](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_212006_001.jpg)
 
-Clean with Alcohol or flux cleaner to eliminate residue.
+Clean with alcohol or flux cleaner to eliminate residue.
 
 Program the CPLD using the [CPLD Programming instructions](https://github.com/jgparker/tipi/wiki/CPLD-Programming).
 
-Install RAM and EPROM (Programmed with Jedimatt42's ROM image) chips, making sure pin 1 notch alight with board markings.  
+Install RAM and EPROM (Programmed with Jedimatt42's ROM image) chips, making sure pin 1 notch aligns with board markings.  
 
 Install CRUBASE jumper as needed for intended installation (I use none for CRUBASE of >1000).
