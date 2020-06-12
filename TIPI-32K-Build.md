@@ -77,7 +77,7 @@ Install and solder the LED with long enough lead to reach the speech housing out
 
 ![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211718.jpg)
 
-Add the +5V surface mount zero ohm power jumper to connect console power to the TIPI/32K.
+Add the +5V surface mount zero ohm power jumper at R7 to connect console power to the TIPI/32K.
 
 ![Jumper](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211950.jpg)
 
