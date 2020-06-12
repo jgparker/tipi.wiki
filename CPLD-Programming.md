@@ -1,6 +1,6 @@
 ## Programming the TIPI-32K CPLD with the Raspberry PI
 
-It's relatively easy to program the CPLD on the TIPI using the Raspberry Pi, either for a newly built board or to load updates when needed.   All you need is 5 female to female jumper wires and access to the Pi's Linux prompt.  This can be done from the TI-99/4a console using telnet, but I really recommend SSH-ing into the Pi using PuTTY for Windows or the equivalent, so you can cut and paste the commands below into the terminal window.  
+It's relatively easy to program the CPLD on the TIPI using the Raspberry Pi, either for a newly built board or to load updates when needed.   All you need is 5 female to female jumper wires and access to the Pi's Linux prompt.  This can be done from the TI-99/4a console using telnet, but I really recommend SSH-ing into the Pi using PuTTY for Windows or the equivalent, so you can cut and paste the commands below into the terminal window.  This procedure assumes the Pi is already connected to the internet to work, so that will have to be set up beforehand.
 
 ### Installing xc3sprog
 
@@ -8,7 +8,7 @@ xc3sprog is the software package for programing the .jed file from the Raspberry
 
 [xc3sprog](https://github.com/matrix-io/xc3sprog)
 
-To install on your Raspberry Pi, first log in to the Pi as user 'tipi' (default password is 'tipi')
+To install on your Raspberry Pi, first log in to the Pi as user 'tipi' (default password is 'tipi').  
 
 ### Add repo and key
 
@@ -65,8 +65,7 @@ wget http://www.lilyandgrace.com/ti/TIPI-32K/CPLD/tipi-32k_top.jed
 
 You should have a file named tipi-32k_top.jed
 
-### Program the CPLD
-
+### Testing the JTAG Chain
 Test that the JTAG chain recognizes the CPLD
 
 ```
