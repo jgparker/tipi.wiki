@@ -39,7 +39,7 @@ The assembly should be somewhat self explanatory since reference designators are
 * Bottom side R7 5V power SMT jumper (to power TIPI/32K off console)
 
 ### Edge Connector Lead Bending and Soldering
-There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so the the 44 pin edge connector is exactly centered on the side of the TIPI/32K PCB.
+There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so that the 44 pin edge connector is exactly centered on the side of the TIPI/32K PCB.
 
 ![Plate](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121635.jpg)
 
@@ -47,7 +47,7 @@ Then bend the leads at a point about two thirds down the pin length, pushing it 
 
 ![Bend](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121905.jpg)
 
-Bend leads on both side of the connector (Flip the connector, not the PCB), then solder the pins.  
+Bend leads on both side of the connector (Flip the connector, not the PCB), then solder the pins.   
 
 ![Connector](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210053.jpg)
 
