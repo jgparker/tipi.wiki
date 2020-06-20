@@ -5,8 +5,11 @@ Here are my suggestions on quick and easy thing to do with your TIPI/32K, not th
 0. Set the URI1 in the TIPI config to ElecticLab's "HTTP://myti99.com"
 
 1. Run Chatti, Chess, SNEK from Electiclab's web page:
+
 `CALL TIPI("URI1.CHATTI")`
+
 `CALL TIPI("URI1.CHESS")`
+
 `CALL TIPI("URI1.SNEK")`
 
 2. Save all of your old cassette based programs to the disks on TIPI/32K
