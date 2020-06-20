@@ -11,7 +11,6 @@
 * [Troubleshooting](https://github.com/jgparker/tipi/wiki/Troubleshooting)
 * [TIPI-32K-Build](https://github.com/jgparker/tipi/wiki/TIPI-32K-Build)
 * [CPLD-Programming](https://github.com/jgparker/tipi/wiki/CPLD-Programming)
-
 * [Fun-with-TIPI](https://github.com/jgparker/tipi/wiki/TIPI-Fun)
 
 
