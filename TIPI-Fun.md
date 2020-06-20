@@ -13,7 +13,8 @@ Here are my suggestions on quick and easy thing to do with your TIPI/32K, not th
 `CALL TIPI("URI1.SNEK")`
 
 2. Save all of your old cassette based programs to the disks on TIPI/32K
-SAVE DSK1.MYPROGRAM
+
+`SAVE DSK1.MYPROGRAM`
 
 3. Run Stuart's TI99 browser for FinalGROM99 and TIPI, using the TIPI mouse extension:
 
