@@ -50,6 +50,11 @@ and here:
 
 and then enter the BBS's URL or IP address and the port number.  You can also use this telnet capability to log into the TIPI's Raspberry Pi (localhost:23, login "tipi" password "tipi").
 
-* load you old .dsk files and FIAD fils on the TIPI disk, so they are accessible both by the console and on the network (Classic99 for example).  For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  Or you can get the TIPI's IP address from the CALL TIPI command and use http://<TIPI IP address>:9900/files.  For the SMB share directory on the TIPI, try `\\tipi\TIPI` or `\\(tipi's ip address)\TIPI` from file explore. 
+* load you old .dsk files and FIAD fils on the TIPI disk, so they are accessible both by the console and on the network (Classic99 for example).  For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  
 
 ![TIPI Web](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/tipiweb.jpg)
+
+* Or you can get the TIPI's IP address from the CALL TIPI command and use http://<TIPI IP address>:9900/files.  For the SMB share directory on the TIPI, try `\\tipi\TIPI` or `\\(tipi's ip address)\TIPI` from file explore. 
+
+![TIPI SMB](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/tipismb.jpg)
+
