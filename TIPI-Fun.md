@@ -6,7 +6,7 @@ Here are my suggestions on quick and easy thing to do with your TIPI/32K, once i
 
 ![CALL TIPI](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020A/20200327_130544.jpg)
 
-* Run SNEK, Chatti, Chess direcly from Electiclab's web page:
+* Run EA5 and BASIC programs like SNEK, Chatti, Chess, etc. directly from the web:
 
 `CALL TIPI("PI.HTTP://MYTI99.COM/SNEK") `
 
@@ -15,6 +15,18 @@ Here are my suggestions on quick and easy thing to do with your TIPI/32K, once i
 `CALL TIPI("PI.HTTP://MYTI99.COM/CHESS")`
 
 `CALL TIPI("PI.HTTP://ftp.whtech.com/TIPI/WEATHER") `
+
+`CALL TIPI("PI.http://www.cwfk.net/4afiles/AMBULANCE")`
+
+`OLD PI.http://myti99.com/RPS`
+
+* Find many more programs to run from the tipi here
+
+[http://myti99.com/](http://myti99.com/)
+
+and here:
+
+[https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/](https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/)
 
 * Save all of your old cassette based BASIC programs to the disks on TIPI/32K
 
@@ -28,24 +40,14 @@ Here are my suggestions on quick and easy thing to do with your TIPI/32K, once i
 
 [https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/](https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/)
 
-*. Run TI Artist from the TIPI, using the TIPI mouse extension.
+* Run TI Artist from the TIPI, using the TIPI mouse extension.
 
 ![TI Artist](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200512_161107.jpg)
-
-* Run the original TI Editor/Assembler from TIPI and compile and run Tombstone City. 
-
-* Find many more programs to run from the tipi here
-
-[http://myti99.com/](http://myti99.com/)
-
-and here:
-
-[https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/](https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/)
 
 * Visit a BBSs using TIPI's Telnet capability: 
 
 `CALL TIPI("TIPI.NET.TELNET")`
 
-and then entering the URL or IP address and the port number.  
+and then enter the BBS's URL or IP address and the port number.  You can also use this telnet capability to log into the TIPI's Raspberry Pi (localhost:23, login "tipi" password "tipi").
 
 * load you old .dsk files and FIAD fils on the TIPI disk, so they are accessible both by the console and on the network (Classic99 for example).  For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  Or you can get the TIPI's IP address from the CALL TIPI command and use http://<TIPI IP address>:9900/files.  For the SMB share directory on the TIPI, try \\tipi\TIPI or \\<tipi's ip address>\TIPI from file explore. 
