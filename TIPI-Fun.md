@@ -4,7 +4,7 @@ Here are my suggestions on quick and easy thing to do with your TIPI/32K, once i
 
 * Set-up the Wifi, Disks and URI shortcuts in the TIPI config. 
 
-![http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020A/20200327_130544.jpg](CALL TIPI)
+![CALL TIPI](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020A/20200327_130544.jpg)
 
 * Run SNEK, Chatti, Chess direcly from Electiclab's web page:
 
@@ -44,7 +44,7 @@ and here:
 
 * Visit a BBSs using TIPI's Telnet capability: 
 
-CALL TIPI("TIPI.NET.TELNET")
+`CALL TIPI("TIPI.NET.TELNET")`
 
 and then entering the URL or IP address and the port number.  
 
