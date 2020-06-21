@@ -48,4 +48,4 @@ and here:
 
 and then entering the URL or IP address and the port number.  
 
-* load you old .dsk files and FIAD fils on the TIPI disk, so they are accessible both by the console and on the network (Classic99 for example).  For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  Or you can get the TIPI's IP address from the CALL TIPI command and use http://<TIPI IP address>:9900/files.  For the SMB share directory on the TIPI, try [\\tipi\TIPI](\\tipi\TIPI) or \\<ip address>\TIPI from file explore. 
+* load you old .dsk files and FIAD fils on the TIPI disk, so they are accessible both by the console and on the network (Classic99 for example).  For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  Or you can get the TIPI's IP address from the CALL TIPI command and use http://<TIPI IP address>:9900/files.  For the SMB share directory on the TIPI, try \\tipi\TIPI or \\<tipi's ip address>\TIPI from file explore. 
