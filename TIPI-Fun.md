@@ -1,23 +1,51 @@
-### You're TIPI/32K is working, Now what?
+### Now that you're TIPI/32K is working, what's next?
 
-Here are my suggestions on quick and easy thing to do with your TIPI/32K, not that its up and running
+Here are my suggestions on quick and easy thing to do with your TIPI/32K, once its up and running:
 
-0. Set the URI1 in the TIPI config to ElecticLab's "HTTP://myti99.com"
+* Set-up the Wifi, Disks and URI shortcuts in the TIPI config. 
 
-1. Run Chatti, Chess, SNEK from Electiclab's web page:
+![http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020A/20200327_130544.jpg](CALL TIPI)
 
-`CALL TIPI("URI1.CHATTI")`
+* Run SNEK, Chatti, Chess direcly from Electiclab's web page:
 
-`CALL TIPI("URI1.CHESS")`
+`CALL TIPI("PI.HTTP://MYTI99.COM/SNEK") `
 
-`CALL TIPI("URI1.SNEK")`
+`CALL TIPI("PI.HTTP://MYTI99.COM/CHATTI")`
 
-2. Save all of your old cassette based programs to the disks on TIPI/32K
+`CALL TIPI("PI.HTTP://MYTI99.COM/CHESS")`
+
+`CALL TIPI("PI.HTTP://ftp.whtech.com/TIPI/WEATHER") `
+
+* Save all of your old cassette based BASIC programs to the disks on TIPI/32K
 
 `SAVE DSK1.MYPROGRAM`
 
-3. Run Stuart's TI99 browser for FinalGROM99 and TIPI, using the TIPI mouse extension:
+* Run Stuart's TI99 browser for FinalGROM99 and TIPI, using the TIPI mouse.  You can find the details on how to run Stuart's Browser below, but I already set up the disks on you TIPI so it will work. 
 
-4. Run TI Artist from the TIPI, using the TIPI mouse extension.
+[http://www.stuartconner.me.uk/ti/ti.htm#internet_web_browser](http://www.stuartconner.me.uk/ti/ti.htm#internet_web_browser)
 
-5. Run the original TI Editor/Assembler from TIPI and compile and run Tombstone City. 
+* There are a few good sites to visit using Stuart's browser listed here
+
+[https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/](https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/)
+
+*. Run TI Artist from the TIPI, using the TIPI mouse extension.
+
+![TI Artist](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200512_161107.jpg)
+
+* Run the original TI Editor/Assembler from TIPI and compile and run Tombstone City. 
+
+* Find many more programs to run from the tipi here
+
+[http://myti99.com/](http://myti99.com/)
+
+and here:
+
+[https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/](https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/)
+
+* Visit a BBSs using TIPI's Telnet capability: 
+
+CALL TIPI("TIPI.NET.TELNET")
+
+and then entering the URL or IP address and the port number.  
+
+* load you old .dsk files and FIAD fils on the TIPI disk, so they are accessible both by the console and on the network (Classic99 for example).  For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  Or you can get the TIPI's IP address from the CALL TIPI command and use http://<TIPI IP address>:9900/files.  For the SMB share directory on the TIPI, try [\\tipi\TIPI](\\tipi\TIPI) or \\<ip address>\TIPI from file explore. 
