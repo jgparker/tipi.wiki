@@ -56,7 +56,7 @@ and then enter the BBS's URL or IP address and the port number.  You can also us
 
 * Or you can get the TIPI's IP address from the CALL TIPI command and use `http://<TIPI IP address>:9900/files`.  
 
-* For the SMB share directory on the TIPI, try `\\tipi\TIPI` or `\\(tipi's ip address)\TIPI` from file explore. 
+* To access the TIPI's disk file system from the windows (SMB) network,  `\\tipi\TIPI` or `\\(tipi's ip address)\TIPI` from windows file explore. This can also be done from Linux using SMB share capabilities.  
 
 ![TIPI SMB](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/tipismb.jpg)
 
