@@ -39,6 +39,13 @@ and here:
 * There are a few good sites to visit using Stuart's browser listed here
 
 [https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/](https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/)
+Ones I recomend include:  
+1. Wagner's Tech Talk  [wagnerstechtalk.com/ti99/index.htm](wagnerstechtalk.com/ti99/index.htm) 
+2. Stuart's Web page  [www.stuartconner.me.uk/tibrowser/z.htm](www.stuartconner.me.uk/tibrowser/z.htm)
+3. ElectricLab's:  [myti99.com](myti99.com)
+4. ArcadeSshopper:  [www.thekeep.net/titest.htm](www.thekeep.net/titest.htm)   
+5. Mine:  [http://www.lilyandgrace.com/ti/](http://www.lilyandgrace.com/ti/)
+
 
 * Run TI Artist from the TIPI, using the TIPI mouse extension.
 
