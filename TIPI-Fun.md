@@ -32,9 +32,11 @@ and here:
 
 `SAVE DSK1.MYPROGRAM`
 
-* Run Stuart's TI99 browser for FinalGROM99 and TIPI, using the TIPI mouse.  You can find the details on how to run Stuart's Browser below, but I already set up the disks on you TIPI so it will work. 
+* Run Stuart's TI99 browser for FinalGROM99 and TIPI, using the TIPI mouse.  You can find the details on how to run Stuart's Browser below. 
 
 [http://www.stuartconner.me.uk/ti/ti.htm#internet_web_browser](http://www.stuartconner.me.uk/ti/ti.htm#internet_web_browser)
+
+![Stuart](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200507_172618.jpg)
 
 * Here are a few good sites to visit using Stuart's browser:
 
