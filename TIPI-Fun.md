@@ -48,7 +48,7 @@ and here:
 Also see [https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/](https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/)
 
 
-* Run TI Artist from the TIPI, using the TIPI mouse extension.
+* Run TI Artist from the TIPI, using the TIPI mouse extension [https://www.jedimatt42.com/downloads/tipi-ti-artist-plus-mouse.zip](https://www.jedimatt42.com/downloads/tipi-ti-artist-plus-mouse.zip).
 
 ![TI Artist](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200512_161107.jpg)
 
