@@ -2,7 +2,7 @@
 
 Here are my suggestions on quick and easy thing to do with your TIPI/32K, once its up and running:
 
-## Set-up the Wifi, Disks and URI shortcuts in the TIPI config. 
+## Set-up the Wifi, Disks and URI shortcuts in the TIPI config
 
 ![CALL TIPI](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020A/20200327_130544.jpg)
 
@@ -20,7 +20,7 @@ Here are my suggestions on quick and easy thing to do with your TIPI/32K, once i
 
 `OLD PI.http://myti99.com/RPS`
 
-## Find many more programs to run from the tipi here
+Find many more programs to run from the tipi here
 
 [http://myti99.com/](http://myti99.com/)
 
@@ -32,7 +32,8 @@ and here:
 
 `SAVE DSK1.MYPROGRAM`
 
-## Run Stuart's TI99 browser for FinalGROM99 and TIPI, using the TIPI mouse.  
+## Run Stuart's TI99 browser for FinalGROM99 and TIPI, using the TIPI mouse
+
 You can find the details on how to run Stuart's Browser below. 
 
 [http://www.stuartconner.me.uk/ti/ti.htm#internet_web_browser](http://www.stuartconner.me.uk/ti/ti.htm#internet_web_browser)
@@ -49,7 +50,9 @@ Here are a few good sites to visit using Stuart's browser:
 Also see [https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/](https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-994a-web-browser/)
 
 
-## Run TI Artist from the TIPI, using the TIPI mouse extension [https://www.jedimatt42.com/downloads/tipi-ti-artist-plus-mouse.zip](https://www.jedimatt42.com/downloads/tipi-ti-artist-plus-mouse.zip).
+## Run TI Artist from the TIPI, using the TIPI mouse extension 
+
+[https://www.jedimatt42.com/downloads/tipi-ti-artist-plus-mouse.zip](https://www.jedimatt42.com/downloads/tipi-ti-artist-plus-mouse.zip).
 
 ![TI Artist](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200512_161107.jpg)
 
