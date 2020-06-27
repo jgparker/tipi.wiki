@@ -62,7 +62,11 @@ Also see [https://atariage.com/forums/topic/304459-web-page-list-for-stuarts-ti-
 
 and then enter the BBS's URL or IP address and the port number.  You can also use this telnet capability to log into the TIPI's Raspberry Pi (localhost:23, login "tipi" password "tipi").
 
-## Load you old .dsk files and FIAD fils on the TIPI disk, so they are accessible both by the console and on the network (Classic99 for example).  For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  
+## Load you old .dsk files and FIAD fils on the TIPI disk
+
+TIPI's file system is accessible both by the console and on the network (can be accessed by Classic99 for example).  
+
+* For the web interface, try [http://tipi:9900/files](http://tipi:9900/files).  
 
 ![TIPI Web](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/tipiweb.jpg)
 
