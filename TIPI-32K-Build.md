@@ -37,12 +37,13 @@ The assembly should be somewhat self explanatory since reference designators are
 * LED, decide if this will stick though a speech housing or not, as needs to be trimmed longer)
 * Micro USB connector (Optional only needed for external TIPI power, not recommended)*
 
-### Edge Connector Lead Bending and Soldering
-There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so that the 44 pin edge connector is exactly centered on the side of the TIPI/32K PCB.
+### Through Hole Solder Assembly Detail
+
+Start with the 44-pin edge Connector.  The trick to bending the leads is to place the TIPI/32K PCB on a flat plate 0.150" high so that the 44 pin edge connector is exactly centered on the side of the TIPI/32K PCB.
 
 ![Plate](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121635.jpg)
 
-Then bend the leads at a point about two thirds down the pin length, pushing it down onto the PCB with a screw driver as shown below.  The should produce a double bend, one at the connector body and one at the 2/3 point at the PCB.
+Bend the leads at a point about two thirds down the pin length, pushing it down onto the PCB with a screw driver as shown below.  This should produce a double bend, one at the connector body and one at the 2/3 point at the PCB.
 
 ![Bend](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_121905.jpg)
 
@@ -50,13 +51,11 @@ Bend leads on both side of the connector (Flip the connector, not the PCB), then
 
 ![Connector](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210053.jpg)
 
-Make sure the first pin is perfectly centered on the pad and that the connector is up against the PCB.  I recommend soldering the four corner pins first on both sides, with the PCB still sitting on the spacer plate.  Then go back and solder the rest after you're happy with the pin centering and location of the connector.  
+Make sure the first pin is perfectly centered on the pad and that the connector is up against the PCB and that the PCB is centered up and down on the connector.  I recommend soldering the four corner pins first on both sides, with the PCB still sitting on the spacer plate.  
 
 ![Solder](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_122227.jpg)
 
-### Through Hole Solder Assembly Detail
-
-Solder the 44 pin edge connector as outlined above.
+Then go back and solder the rest after you're happy with the pin centering and location of the connector.  
 
 ![RAM Socket](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210614.jpg)
 
