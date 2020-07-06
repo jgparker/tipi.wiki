@@ -29,14 +29,13 @@ The assembly should be somewhat self explanatory since reference designators are
 ### Recommended Soldering Order:
 
 * Surface mount parts (Done by the proto board house hopefully)
-* Micro USB connector (optional, only for external TIPI power, harder to solder)
 * 44 pin edge connector 
 * Bottom side RAM socket (2 machined single row sockets)
 * Top Side EPROM socket (2 machined single row sockets)
-* 2 pin power tap
+* 2 pin 5V power tap
 * RPi, JTAG and CRUBASE headers (all at once)
 * LED, decide if this will stick though a speech housing or not, as needs to be trimmed longer)
-* Bottom side R7 5V power SMT jumper (to power TIPI/32K off console)
+* Micro USB connector (Optional only needed for external TIPI power, not recommended)*
 
 ### Edge Connector Lead Bending and Soldering
 There is a trick to bending the leads on the card edge connector for soldering quickly and precisely. You'll need to place the TIPI/32K PCB on a flat plate 0.150" high so that the 44 pin edge connector is exactly centered on the side of the TIPI/32K PCB.
@@ -57,11 +56,11 @@ Make sure the first pin is perfectly centered on the pad and that the connector 
 
 ### Through Hole Solder Assembly Detail
 
-Solder the the Micro USB power connector (Optional), followed by the 44 pin edge connector.
+Solder the 44 pin edge connector as outlined above.
 
 ![RAM Socket](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210614.jpg)
 
-The two bottom RAM SIP sockets
+Solder on the two bottom RAM SIP sockets
 
 ![RAM Soldered](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_210755.jpg)
 
@@ -77,11 +76,11 @@ Install and solder the LED with long enough lead to reach the speech housing out
 
 ![LED](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211718.jpg)
 
-Add the +5V surface mount zero ohm power jumper at R7 to connect console power to the TIPI/32K.
+If the TIPI is going to be powered externally rather than by the console solder (not recommended)  the the Micro USB power connector needs to be soldered on.  This should be done early in the soldering process as other parts my block access to the fine pitch pins on the back of this part.  Also, make sure you do not place the zero ohm jumper R7, as this brings power from the console and will conflict with the external power. 
 
 ![Jumper](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211950.jpg)
 
-This is what the completed bottom side should look like.
+This is what the completed bottom side should look like. 
 
 ![Bottom](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200601_211953.jpg)
 
@@ -93,6 +92,6 @@ Clean with alcohol or flux cleaner to eliminate residue.
 
 Program the CPLD using the [CPLD Programming instructions](https://github.com/jgparker/tipi/wiki/CPLD-Programming).
 
-Install RAM and EPROM (Programmed with Jedimatt42's ROM image) chips, making sure pin 1 notch aligns with board markings.  
+Install RAM and Programmed EPROM (using Jedimatt42's ROM image) ICs, making sure pin 1 notch aligns with board markings.  
 
 Install CRUBASE jumper as needed for intended installation (I use none for CRUBASE of >1000).
