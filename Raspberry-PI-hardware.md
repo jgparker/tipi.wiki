@@ -16,6 +16,8 @@ Also, if you want to use the Pi to program the CPLD on the TIPI, you may want to
 
 ![CPLD](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200506_130608.jpg)
 
+Raspberry Pi Zero Ws with the correct connectors pre-soldered on are also also available from Arcade Shopper.  
+
 ### Installing the Raspberry Pi on the TIPI/32K
 
 Simply plug the Pi ZeroW onto the TIPI/32K board with the SD card facing the front of the box.  Make sure the pins are aligned as the 10 pin connector can be shifted one row forward or backwards on the header.  If you’re powering the PI off the TIPI, connect the jumper from the TIPI/32K power tap to Pin 2 or 4 of the Pi.  If the Pi will be powered externally, the jumper should not be placed and a suitable Micro USB power supply should be used.  
