@@ -13,15 +13,17 @@ Once assembled, install the TIPI/32K into the side-port of the TI-99/4A.
 
 ### Determine CRUBASE
 
-The TIPI-32K ships (if built by J-Data) with the CRUBASE set to >1000 (no CRU jumper set).  This should work fine for most applications.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  Choise a CRU address that does not conflict with other peripherals.  
+The TIPI-32K ships (if built by J-Data) with the CRUBASE set to >1000 (no CRU jumper set).  This should work fine for most applications.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  Choose a CRU address that does not conflict with other peripherals.  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board.  The TIPI/32K only uses the fist thee jumpers for CRU addrss, which limits it to a range of >1000 to >1700.
 
-The TIPI/32K has the ability to disable the internal 32K RAM.  This can be done to allow the use of external memory, such as a PEB 32K card, a NanoPEP, or a 1 MB SAMS sidecar.  Internal RAM is disabled by setting the last CRUBASE bit with a jumper.  This is differnt fro a standard TIPI and does limit the TIPI's CRU address to a range of >1000 to >1700.  This jumper the right most one, see picture below.  When in this mode, the external RAM will used in place of the internal RAM.  The TIPI will not work correlcy with the Jumper placed and no external RAM as it does need some form of external RAM.  
+The TIPI/32K has the ability to disable its internal 32K RAM.  This can be done to allow the use of external memory, such as a PEB 32K card, a NanoPEP, or a 1 MB SAMS sidecar.  Internal RAM is disabled by setting the last CRUBASE bit with a jumper.  This jumper this  rear most position, see picture below.  When in this mode, the external RAM will used in place of the internal RAM.  The TIPI will not work correctly with this Jumper placed and no external RAM as it does need 32K RAM to work.  
 
 ![CRUBASE >1800](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200606_111505.jpg)
 
 ### Setup the micro-sd
 
 Download the SD card image for your Raspberry Pi. The image works on both a Raspberry Pi 3, and a Pi Zero W.  The SD card image is on [my download page](https://github.com/jgparker/tipi/wiki/Downloads) or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD card image to a 2GB or greater Micro-SD card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
+
+Pre-programmed SD cards are also available from Arcade Shopper.  
 
 ### Power up the Pi
 
