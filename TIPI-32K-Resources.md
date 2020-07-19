@@ -1,4 +1,4 @@
-### Here are a few resources for TIPI, TIPI/32K and TI-99/4A you might find helpful:
+### Here are a few resources for TIPI, TIPI/32K and TI-99/4A you might find useful:
 
 * JediMatt42's [TIPI WIKI](https://github.com/jedimatt42/tipi/wiki)
 * JediMatt42's [download page (DSR ROM, SD image, etc.)](https://www.jedimatt42.com/downloads.html)
