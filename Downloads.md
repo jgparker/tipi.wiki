@@ -2,7 +2,7 @@
 
 For setting up your TIPI/32K board:
 
-* [tipi-sdimage-buster-2.3.zip](http://www.lilyandgrace.com/ti/TIPI-32K/ISO/tipi-sdimage-buster-2.3.zip) - (4GB image) - TIPI Raspberry PI PI Zero W SD - Card Image (2020-07-07). 
+* [tipi-sdimage-buster-2.5.zip](http://www.lilyandgrace.com/ti/TIPI-32K/ISO/tipi-sdimage-buster-2.5.zip) - (4GB image) - TIPI Raspberry PI PI Zero W SD - Card Image (2020-07-15). 
 This is unchanged from standard TIPI.  Modifications available at github/jedimatt42
 
 For building or upgrading a TIPI:
@@ -13,4 +13,3 @@ For building or upgrading a TIPI:
 
 *  [TIPI-32K PCB and SMT files](http://www.lilyandgrace.com/ti/TIPI-32K/PCB/)  - TIPI/32k PCB FAB files (Gerbers) and SMT build files (BOM, Placement) files.
 
-* [Atariage TIPI enabled software listing](https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/)
