@@ -34,6 +34,8 @@ TIPI/32k is a derivative of the original TIPI designed by Jedimatt42 and Electri
 
 [Atariage Development/ Support Thread](https://atariage.com/forums/topic/304361-tipi-in-a-speech-synthesizer-housing/)
 
+[Other TIPI/32K Resources](https://github.com/jgparker/tipi/wiki/TIPI-32K-Resources)
+
 ## Where to buy
 
 [Buy assembled Boards at ArcadeShopper](https://www.arcadeshopper.com/wp/?page_id=11#!/Combo-32k-TIPI-pcb-PREORDER/p/202179717/category=51383217)
