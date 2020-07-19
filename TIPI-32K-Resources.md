@@ -4,7 +4,7 @@
 * JediMatt42's [download page (DSR ROM, SD image, etc.)](https://www.jedimatt42.com/downloads.html)
 * Arcade Shopper's [TIPI FAQ](https://www.arcadeshopper.com/wp/?cat=16) and TI-99/4A [FAQ](https://www.arcadeshopper.com/wp/?cat=31)
 * Arcade Shopper's [TIPI/32K product Listing ](https://www.arcadeshopper.com/wp/?page_id=11#!/Combo-32k-TIPI-pcb-PRE-ORDER/p/202179717) (to buy assembled boards)
-* JLC PCB [Quote Page (for PCB fab and SMT build)](https://jlcpcb.com/)
+* JLC PCB [Quote Page](https://jlcpcb.com/) (for PCB fab and SMT build)
 * Your TIPI's [web management page](http://tipi:9900/files) (Assuming you TIPI is turned on and on your local network.)
 * Your TIPI's Network share location  "\\\TIPI" (Assuming you TIPI is turned on and on your local Windows share/SMB network.)
 * Raspberry Pi Zero W Product pages (to buy for $10!)[  Raspberry Pi org](https://www.raspberrypi.org/products/raspberry-pi-zero-w/), [  Adafruit](https://www.adafruit.com/product/3400), [  Sparrkfun](https://www.sparkfun.com/products/14277), [  Canakit](https://www.canakit.com/raspberry-pi-zero-wireless.html)
