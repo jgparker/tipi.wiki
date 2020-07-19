@@ -14,5 +14,5 @@
 > * [General TIPI Support](https://atariage.com/forums/topic/277635-tipi-usage-and-support/)
 > * [TIPI Enable Software](https://atariage.com/forums/topic/278913-tipi-enabled-software-listing/)
 > * [General TI-99/4A Forum](https://atariage.com/forums/forum/164-ti-994a-computers/)
-* All TIPI/32K [Design files (PCB, CPLD, SMT, etc.)](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech) on Github
-* J-Data's  [download file repository](http://www.lilyandgrace.com/ti/TIPI-32K/)  (CPLD JDEC files, EPROM Bin files, SD card ISO, PCB gerbers, SMT build files)
+* TIPI/32K [Design files](https://github.com/jedimatt42/tipi/tree/master/hardware/tipi-speech) (PCB, CPLD, SMT, etc.) on Github
+* J-Data's  [Download file repository](http://www.lilyandgrace.com/ti/TIPI-32K/)  (CPLD JDEC files, EPROM Bin files, SD card ISO, PCB gerbers, SMT build files)
