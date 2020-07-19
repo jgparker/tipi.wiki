@@ -1,7 +1,7 @@
 ### Here are a few resources for TIPI, TIPI/32K and TI-99/4A you might find useful:
 
 * JediMatt42's [TIPI WIKI](https://github.com/jedimatt42/tipi/wiki)
-* JediMatt42's [download page (DSR ROM, SD image, etc.)](https://www.jedimatt42.com/downloads.html)
+* JediMatt42's [download page](https://www.jedimatt42.com/downloads.html)  (EPROM BINs, SD card ISOs, etc.)
 * Arcade Shopper's [TIPI FAQ](https://www.arcadeshopper.com/wp/?cat=16) and TI-99/4A [FAQ](https://www.arcadeshopper.com/wp/?cat=31)
 * Arcade Shopper's [TIPI/32K product Listing ](https://www.arcadeshopper.com/wp/?page_id=11#!/Combo-32k-TIPI-pcb-PRE-ORDER/p/202179717) (to buy assembled boards)
 * JLC PCB [Quote Page](https://jlcpcb.com/) (for PCB fab and SMT build)
