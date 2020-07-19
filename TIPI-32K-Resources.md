@@ -1,9 +1,9 @@
 ### Here are a few resources for TIPI, TIPI/32K and TI-99/4A you might find helpful:
 
-* [JediMatt42's TIPI WIKI](https://github.com/jedimatt42/tipi/wiki)
-* [JediMatt42's download page (DSR ROM, SD image, etc.)](https://www.jedimatt42.com/downloads.html)
-* [Arcade Shopper's TIPI FAQ](https://www.arcadeshopper.com/wp/?cat=16) and TI-99/4A [FAQ](https://www.arcadeshopper.com/wp/?cat=31)
-* [Arcade Shopper's TIPI/32K product Listing (to buy assembled boards)](https://www.arcadeshopper.com/wp/?page_id=11#!/Combo-32k-TIPI-pcb-PRE-ORDER/p/202179717)
+* JediMatt42's [TIPI WIKI](https://github.com/jedimatt42/tipi/wiki)
+* JediMatt42's [download page (DSR ROM, SD image, etc.)](https://www.jedimatt42.com/downloads.html)
+* Arcade Shopper's [TIPI FAQ](https://www.arcadeshopper.com/wp/?cat=16) and TI-99/4A [FAQ](https://www.arcadeshopper.com/wp/?cat=31)
+* Arcade Shopper's [TIPI/32K product Listing (to buy assembled boards)](https://www.arcadeshopper.com/wp/?page_id=11#!/Combo-32k-TIPI-pcb-PRE-ORDER/p/202179717)
 * [JLC PCB (for PCB fab and SMT build)](https://jlcpcb.com/)
 * Your TIPI's [web management page](http://tipi:9900/files) (Assuming you TIPI is turned on and on your local network.)
 * Your TIPI's Network share location  "\\\TIPI" (Assuming you TIPI is turned on and on your local Windows share/SMB network.)
