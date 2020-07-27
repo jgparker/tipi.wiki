@@ -1,6 +1,6 @@
 ### Here are a few resources for TIPI, TIPI/32K and TI-99/4A you might find useful:
 
-* Wagner's Tech Talk [TIPI/32K Instructions and product Review](https://www.youtube.com/watch?v=CG3n5KGkImU) 
+* Wagner's Tech Talk [TIPI/32K Build Instructions and Product Review](https://www.youtube.com/watch?v=CG3n5KGkImU) 
 * JediMatt42's [TIPI WIKI](https://github.com/jedimatt42/tipi/wiki)
 * JediMatt42's [download page](https://www.jedimatt42.com/downloads.html)  (EPROM BINs, SD card ISOs, etc.)
 * Arcade Shopper's [TIPI FAQ](https://www.arcadeshopper.com/wp/?cat=16) and TI-99/4A [FAQ](https://www.arcadeshopper.com/wp/?cat=31)
