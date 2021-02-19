@@ -31,6 +31,6 @@ A: Yes, but you’ll have to disable the TIPI-32K's internal RAM by placing the 
 A: Yes, but if you PEB has any RAM (32K or SAMS) you’ll have to disable the TIPI-32K's internal RAM by placing the rear most CRUBASE header.  
 
 ### Q: Will a TIPI-32K work with a speech Synthesizer?
-A: Yes, but you’ll have to connect the TIPI-32K to the console and the Speech Synthesizer to the TIPI-32K, becasue (most) speech synthesizers do not pass 5V power through to the next expansion module.  
+A: Yes, but you’ll have to connect the TIPI-32K to the console and the Speech Synthesizer to the TIPI-32K, because (most) speech synthesizers do not pass 5V power through to the next expansion module.  
 
 ![Speech](https://atariage.com/forums/uploads/monthly_2020_06/IMG_0018.JPG.880d6d9203214131f9a14ac893114708.JPG)  
