@@ -22,7 +22,15 @@ A: Connect the mouse dongle to the front Micro USB connector on the Pi.  This re
 
 ![Mouse](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNTEyXzE2MDQyOC5qcGcqZWFmZmQ1MWUxOWM4Y2E3MmNkOGUzNjk4ZDNhZDFiZmU)
 
-### Q: Does the TIPI-32K work with the 1MB SAMS card or BEP 32k RAM expansion?
-A: Yes, but you’ll have to disable the TIPI-32K's internal RAM by setting the CRUBASE to >1800 or higher.  This is done by placing the rear most CRUBASE header.  
+### Q: Does the TIPI-32K work with the 1MB SAMS card or sidecar 32k RAM expansion?
+A: Yes, but you’ll have to disable the TIPI-32K's internal RAM by placing the rear most CRUBASE header (this does not affect the CRUBASE address).  Not sure why anyone would use a sidecar 32K with a TIPI/32K, since this functionality is included, but it does work.  
 
+![SAMS](http://www.lilyandgrace.com/2018/index.php?cmd=preview&sfpg=MjAyMEMvKjIwMjAwNjA0XzE1NTc1MS5qcGcqMmRkMzU0OWFkNjdhZTc2ODZmMDAxMDIyNjg3OTVkN2I)
 
+### Q: Does the TIPI-32K work with a Peripheral Expansion Box?
+A: Yes, but if you PEB has any RAM (32K or SAMS) you’ll have to disable the TIPI-32K's internal RAM by placing the rear most CRUBASE header.  
+
+### Q: Will a TIPI-32K work with a speech Synthesizer?
+A: Yes, but you’ll have to connect the TIPI-32K to the console and the Speech Synthesizer to the TIPI-32K, becasue (most) speech synthesizers do not pass 5V power through to the next expansion module.  
+
+![Speech](https://atariage.com/forums/uploads/monthly_2020_06/IMG_0018.JPG.880d6d9203214131f9a14ac893114708.JPG)  
