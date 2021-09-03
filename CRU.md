@@ -4,15 +4,18 @@ TIPI/32K supports CRU address base >1000 thru >1700. The most significant three 
 
 The jumper block is a 4 bit nibble with most significant bit on the top:
 
-> >1x00
->   8 [..]
->   4 [..]
->   2 [..]
->   1 [..]
+```
+ >1x00
+   8 [..]
+   4 [..]
+   2 [..]
+   1 [..]
+```
+The pins on the left are all a pull down to ground:
 
-The pins on the left are all a pull down to ground.
 | 8 | 4 | 2 | 1 | CRUBASE | TYPICAL |
 | 0 | 0 | 0 | 0 | >1000 | Hard & RAM drives |
+
 0 	0 	0 	1 	>1100 	TI, Corcomp, Myarc FDC
 0 	0 	1 	0 	>1200 	
 0 	0 	1 	1 	>1300 	RS232-1/2
