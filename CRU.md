@@ -13,6 +13,16 @@ The jumper block is a 4 bit nibble with most significant bit on the top:
 ```
 The pins on the left are all a pull down to ground:
 
+
+| JTAG pin | purpose | RPi GPIO | Color in Pic |
+| --- | --- | --- | --- |
+| 1 | TCK | 11 | Red |
+| 2 | GND  | 9 | Brown |
+| 3 | TDO | 13 | Orange |
+| 5 | TMS | 7 | Yellow |
+| 9 | TDI | 15 | Green |
+
+
 | 8 | 4 | 2 | 1 | CRUBASE | TYPICAL |
 | 0 | 0 | 0 | 0 | >1000 | Hard & RAM drives |
 
