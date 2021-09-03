@@ -22,6 +22,9 @@ The pins on the left are all a pull down to ground:
 | 5 | TMS | 7 | Yellow |
 | 9 | TDI | 15 | Green |
 
+| 8 | 4 | 2 | 1 |
+| --- | --- | --- | --- |
+| 1 | TCK | 11 | Red |
 
 | 8 | 4 | 2 | 1 | CRUBASE | TYPICAL |
 | 0 | 0 | 0 | 0 | >1000 | Hard & RAM drives |
