@@ -25,7 +25,6 @@ The pins on the left are all a pull down to ground:
 | 8 | 4 | 2 | 1 | CRUBASE | TYPICAL |
 | --- | --- | --- | --- | --- | --- |
 | 1 | TCK | 11 | Red | >1000 | Hard & RAM drives |
-
 | 8 | 4 | 2 | 1 | CRUBASE | TYPICAL |
 | 0 | 0 | 0 | 0 | >1000 | Hard & RAM drives |
 
@@ -57,3 +56,10 @@ This is not a complete list by any means.
 For maximum TIPI functionality, TIPI works best at >1000 if along side an existing floppy controller or >1100 if alone. This allows the DSK1-3, and DSK. <volumename> feature to work.
 
 At higher CRUBASES >1200 - >1F00, "TIPI." and "PI." devices are available, as well as all other low level functionality such as networking features.
+
+
+
+
+
+
+
