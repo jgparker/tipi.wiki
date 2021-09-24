@@ -11,7 +11,7 @@
 
 ### Determine CRUBASE
 
-The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set).  This should work best for most applications.  Choose a CRU address that does not conflict with your other peripherals.  For a common card CRU usage chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board (Factory Default).  The TIPI/32K only uses the fist thee jumpers for CRU address, which limits it to a range of >1000 to >1700, as the last bit is used to disable the internal 32K SRAM.
+The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set, see image below).  This should work best for most applications.  Choose a CRU address that does not conflict with your other peripherals.  For a common card CRU usage chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  The TIPI/32K only uses the fist thee jumpers for CRU address, which limits it to a range of >1000 to >1700, as the last bit is used to disable the internal 32K SRAM.
 
 CRUBASE Jumper settings:
 | 1 | 2 | 3 | 4 | CRUBASE | Use | 
