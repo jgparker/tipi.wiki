@@ -11,13 +11,13 @@
 
 ### Determine CRUBASE
 
-The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set).  This should work best for most applications.  Choose a CRU address that does not conflict with your other peripherals.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board (Factory Default).  The TIPI/32K only uses the fist thee jumpers for CRU address, which limits it to a range of >1000 to >1700, as the last bit is used to disable the internal 32K SRAM.
+The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set).  This should work best for most applications.  Choose a CRU address that does not conflict with your other peripherals.  For a common card CRU usage chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board (Factory Default).  The TIPI/32K only uses the fist thee jumpers for CRU address, which limits it to a range of >1000 to >1700, as the last bit is used to disable the internal 32K SRAM.
 
 CRUBASE Jumper settings:
 | 1 | 2 | 3 | 4 | CRUBASE | Use | 
 | --- | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | x | >1000 | Hard & RAM drives | 
-| 1 | 0 | 0 | x | >1100 | Disk Controller | 
+| 1 | 0 | 0 | x | >1100 | Disk Controller (Default) | 
 | 0 | 1 | 0 | x | >1200 |  | 
 | 1 | 1 | 0 | x | >1300 | RS232-1/2  | 
 | 1 | 1 | 0 | x | >1400 |  | 
@@ -27,7 +27,7 @@ CRUBASE Jumper settings:
 
 ### Disabling the 32K Memory (optional)
 
-The TIPI/32K has the ability to disable its internal 32K RAM.  This can be done to allow the use of external memory, such as a PEB 32K card, a NanoPEP, or a SAMS sidecar.  Internal RAM is disabled by setting the last/rear CRUBASE bit with a jumper.  This jumper is in last/rear most position, see picture below.  When in this mode, the external RAM will used in place of the internal RAM.  The TIPI will not work correctly with this Jumper placed and no external RAM as TIPI needs 32K of RAM to work.  
+The TIPI/32K has the ability to disable its internal 32K RAM.  This can be done to allow the use of external memory, such as a PEB 32K card, a NanoPEP, or a SAMS sidecar.  Internal RAM is disabled by installing the last/rear CRUBASE jumper.  See picture below.  When in this mode, the external RAM will used in place of the internal RAM.  The TIPI will not work correctly with this Jumper placed and no external RAM as TIPI needs 32K of RAM to work.  
 
 CRUBASE Jumper settings:
 | 1 | 2 | 3 | 4 | Internal Ram |
