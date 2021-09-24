@@ -13,7 +13,7 @@ Once assembled, install the TIPI/32K into the side-port of the TI-99/4A.
 
 ### Determine CRUBASE
 
-The TIPI-32K ships (if built by J-Data) with the CRUBASE set to >1000 (no CRU jumper set).  This should work fine for most applications.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  Choose a CRU address that does not conflict with other peripherals.  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board.  The TIPI/32K only uses the fist thee jumpers for CRU addrss, which limits it to a range of >1000 to >1700.
+The TIPI-32K now ship with the CRUBASE set to >1100 (first CRU jumper set).  This should work best for most applications.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  Choose a CRU address that does not conflict with other peripherals.  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board.  The TIPI/32K only uses the fist thee jumpers for CRU addrss, which limits it to a range of >1000 to >1700.
 
 ### Disabling the 32K Memory (optional)
 
