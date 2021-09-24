@@ -7,13 +7,11 @@
 * Suitable power supply for Raspberry Pi (Optional, any Micro USB 5v supply should work).    
 * A good used Speech Synthesizer or 3D printed housing (Optional)
 
-Once assembled, install the TIPI/32K into the side-port of the TI-99/4A.
-
 ![Installed](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200527_140107.jpg) 
 
 ### Determine CRUBASE
 
-The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set).  This should work best for most applications.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  Choose a CRU address that does not conflict with your other peripherals.  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board.  The TIPI/32K only uses the fist thee jumpers for CRU addrss, which limits it to a range of >1000 to >1700.
+The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set).  This should work best for most applications.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  Choose a CRU address that does not conflict with your other peripherals.  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board.  The TIPI/32K only uses the fist thee jumpers for CRU address, which limits it to a range of >1000 to >1700.
 
 CRUBASE settings:
 | 1 | 2 | 3 | 4 | CRUBASE | Use | 
@@ -41,11 +39,13 @@ CRUBASE settings:
 
 ![CRUBASE >1800](http://www.lilyandgrace.com/2018/_sfpg_data/preview/2020C/20200606_111505.jpg)
 
-### Setup the micro-sd
+### Setup the Micro-SD
 
 Download the SD card image for your Raspberry Pi. The image works on both a Raspberry Pi 3, and a Pi Zero W.  The SD card image is on [my download page](https://github.com/jgparker/tipi/wiki/Downloads) or in Jedimatt42's [Downloads](https://github.com/jedimatt42/tipi/wiki/Downloads) page and is common to all TIPIs.  Flash the SD card image to a 2GB or greater Micro-SD card. I'd recommend using Etcher to flash the image. It is supported for Linux, Windows and OS X.
 
 Pre-programmed SD cards are also available from Arcade Shopper.  
+
+Once assembled, install the TIPI/32K into the side-port of the TI-99/4A.
 
 ### Power up the Pi
 
