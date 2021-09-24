@@ -27,7 +27,7 @@ CRUBASE Jumper settings:
 
 ### Disabling the 32K Memory (optional)
 
-The TIPI/32K has the ability to disable its internal 32K RAM.  This can be done to allow the use of external memory, such as a PEB 32K card, a NanoPEP, or a SAMS sidecar.  Internal RAM is disabled by installing the last/rear CRUBASE jumper.  See picture below.  When in this mode, the external RAM will used in place of the internal RAM.  The TIPI will not work correctly with this Jumper placed and no external RAM as TIPI needs 32K of RAM to work.  
+The TIPI/32K has the ability to disable its internal 32K RAM.  This can be done to allow the use of external memory, such as a PEB 32K card, a NanoPEP, or a SAMS sidecar.  Internal RAM is disabled by installing the last/rear CRUBASE jumper.  See picture below.  When in this mode, the external RAM will be used in place of the internal RAM.  The TIPI will not work correctly with this Jumper placed and no external RAM as TIPI needs 32K of RAM to work.  
 
 CRUBASE Jumper settings:
 | 1 | 2 | 3 | 4 | Internal Ram |
