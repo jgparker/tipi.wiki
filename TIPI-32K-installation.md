@@ -15,7 +15,6 @@ Once assembled, install the TIPI/32K into the side-port of the TI-99/4A.
 
 The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set).  This should work best for most applications.  For a common card CRU chart, go here: [CRUBASE](https://github.com/jedimatt42/tipi/wiki/crubase).  Choose a CRU address that does not conflict with other peripherals.  For example, to set the CRU address to >1100 (same as TI Disk controller) you would set the first jumper, closest to the front of the TIPI/32K board.  The TIPI/32K only uses the fist thee jumpers for CRU addrss, which limits it to a range of >1000 to >1700.
 
-
 | 1 | 2 | 3 | 4 | CRUBASE | Use | Internal Ram |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | >1000 | Hard & RAM drives | Enabled |
@@ -27,7 +26,13 @@ The TIPI-32K now ships with the CRUBASE set to >1100 (first/front CRU jumper set
 | 0 | 1 | 1 | 0 | >1600 |  | Enabled |
 | 1 | 1 | 1 | 0 | >1700 | hexbus | Enabled |
 | 0 | 0 | 0 | 1 | >1000 | Hard & RAM drives | Disabled |
-
+| 1 | 0 | 0 | 1 | >1100 | Disk Controller | Disabled |
+| 0 | 1 | 0 | 1 | >1200 |  | Disabled |
+| 1 | 1 | 0 | 1 | >1300 | RS232-1/2  | Disabled 
+| 1 | 1 | 0 | 1 | >1400 |  | Disabled |
+| 1 | 0 | 1 | 1 | >1500 | RS232-1/2 | Disabled |
+| 0 | 1 | 1 | 1 | >1600 |  | Disabled |
+| 1 | 1 | 1 | 1 | >1700 | hexbus | Disabled |
 
 
 
